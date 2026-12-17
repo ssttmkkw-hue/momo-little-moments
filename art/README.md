@@ -18,8 +18,7 @@
 | `ref/wen_ning.png` | 1024×1536 | 前作仓库 `codex/新确定版美术/女会员实装立绘/wen_ning_neutral.png` | 委托方旧素材（Codex 生成） | `a2899eb6976a3d45451f6f1de3dea83e8dc4ed79` |
 | `ref/bai_yingyue.png` | 1024×1536 | 前作仓库 `codex/新确定版美术/女会员实装立绘/bai_yingyue_neutral.png` | 委托方旧素材（Codex 生成） | `7e37e6186d71563f63028eb4791c37ac624e933c` |
 | `ref/newyear_scarf_dress.webp` | 1080×1920 | 前作仓库 `claude/game/public/assets/cg/window_photo.webp` | 委托方旧素材（生成方未核对） | `743ce097a52677d99497de3f5a4fa90da1820907` |
-
-`ref/hero_ref.png` 由批次 0 生成，生成后在这里补一行。
+| `ref/hero_ref.png` | 1024×1536 | 批次 0 使用内置 ImageGen，根据 `ref/hero.png` 生成，见[提示词](prompts/hero_ref.txt) | 男主双视图，仅用于后续 CG 参考 | `f064b8b143a46a14d695eda080cd530d6474a5da` |
 
 ## 状态表
 
@@ -29,13 +28,13 @@
 
 | ID | 文件 | 状态 | 实际尺寸 | 备注 |
 |---|---|---|---|---|
-| `momo_adult_work_neutral` | `sprites/momo_adult_work_neutral.png` | todo | | |
-| `momo_phone_winter_neutral` | `sprites/momo_phone_winter_neutral.png` | todo | | |
-| `bg_momo_room_day` | `bg/bg_momo_room_day.png` | todo | | |
-| `bg_agency_day` | `bg/bg_agency_day.png` | todo | | |
-| `bg_street_summer` | `bg/bg_street_summer.png` | todo | | |
+| `momo_adult_work_neutral` | `sprites/momo_adult_work_neutral.png` | done | 1024×1536 | 透明 PNG |
+| `momo_phone_winter_neutral` | `sprites/momo_phone_winter_neutral.png` | done | 1254×1254 | 透明 PNG |
+| `bg_momo_room_day` | `bg/bg_momo_room_day.png` | done | 941×1672 |  |
+| `bg_agency_day` | `bg/bg_agency_day.png` | done | 941×1672 |  |
+| `bg_street_summer` | `bg/bg_street_summer.png` | done | 941×1672 |  |
 
-另有 `ref/hero_ref.png`（男主参考，不计入素材）：todo
+另有 `ref/hero_ref.png`（男主参考，不计入素材）：done，1024×1536
 
 ### 批次 1：纵切（第一、三、六章）（27 张）
 
@@ -135,4 +134,23 @@
 
 ## 批次记录
 
-每个批次做完后，按任务书第 10 节的格式在下面追加一段。
+### 批次 0 · 身份与空间定稿 · 2026-12-17
+
+**完成并自检通过的图及备选**　下表列出 5 张素材和 1 张男主参考图。每张保留 1 个备选，均由内置 ImageGen 原生生成。主选状态为 `done`，待委托方确认。
+
+| ID 与主选原图 | 主选特征 | 备选文件 | 备选特征 |
+|---|---|---|---|
+| [`momo_adult_work_neutral`](sprites/momo_adult_work_neutral.png) | 麻花针织开衫，略侧身 | [`momo_adult_work_neutral_v2.png`](candidates/momo_adult_work_neutral_v2.png) | 素面开衫，更接近正面 |
+| [`momo_phone_winter_neutral`](sprites/momo_phone_winter_neutral.png) | 双脚并拢 | [`momo_phone_winter_neutral_v2.png`](candidates/momo_phone_winter_neutral_v2.png) | 一脚轻抬 |
+| [`hero_ref`](ref/hero_ref.png) | 右图闭口微笑 | [`hero_ref_v2.png`](candidates/hero_ref_v2.png) | 右图露齿笑 |
+| [`bg_momo_room_day`](bg/bg_momo_room_day.png) | 直背椅、浅色窗帘、黄铜台灯 | [`bg_momo_room_day_v2.png`](candidates/bg_momo_room_day_v2.png) | 弯木椅、蓝窗帘、琥珀玻璃灯 |
+| [`bg_agency_day`](bg/bg_agency_day.png) | 圆桌、曲木椅、带轮暖气 | [`bg_agency_day_v2.png`](candidates/bg_agency_day_v2.png) | 方桌、软包椅、暖风机 |
+| [`bg_street_summer`](bg/bg_street_summer.png) | 浅墙、条纹篷、兔子和小熊 | [`bg_street_summer_v2.png`](candidates/bg_street_summer_v2.png) | 木立面、蓝瓦、两只小熊 |
+
+**标为 `needs_review` 的图**　无。已逐张对照第 9 节自检并核对 PNG 尺寸。长屏裁切时，住处主选的灯座左缘、婚介所主选的暖气右缘及备选暖风机的一部分可能被裁掉。当前按原图估算，尚未在游戏界面中验证裁切和对话框遮挡。
+
+**实际出图尺寸和立绘背景**　主选与备选同规格。成年桃音 1024×1536、冬装 Q 版 1254×1254，均为透明 PNG。男主双视图 1024×1536，浅灰底。三组背景均为 941×1672。未放大、拼接或修图。
+
+**与任务书不一致的地方及提示词调整**　保留第 4 节展开后的提示词，追加发夹与红绳的画面方位、手脚姿态、男主笑容幅度和双视图间距，便于核对身份。背景补充了机位、材质与物件位置，重试时调整桌面高度、预约表留白和店铺前后关系，以减少裁切、遮挡和伪文字。按第 4 节直接交付三张空间母图及备选，未单独制作平面草图。每张原图的实际提示词、参考图、日期、重试次数及未采用稿的提示词均见 [prompts/](prompts/)。
+
+**需要委托方决定的事**　确认六组是否采用主选，或按 ID 指定备选及需调整之处。确认前暂停，未开始批次 1。

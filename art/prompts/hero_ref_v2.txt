@@ -1,0 +1,10 @@
+Original premium anime visual-novel illustration for a quiet contemporary slice-of-life story about two adults in ordinary working life. Refined thin softly colored linework, soft painterly cel shading with gentle gradients, low-to-medium saturation palette of peach, misty apricot, ivory, warm wood, winter blue and tea brown, natural light decided by the scene, believable everyday objects and materials. Restrained, calm, lived-in mood. No sparkles, no floating hearts, no glow filter, no lens flare. No text, letters, numbers, logos, watermark, signature, border or UI.
+Use case: identity-preserve. Character reference sheet of the SAME man shown in reference image 1: The male protagonist, an ordinary calm man in his mid-twenties with a slim build, short tousled dark-brown hair and brown eyes, exactly as in the hero reference. Not an idol face.
+Two bust-up views side by side on one canvas: on the left a front view with a neutral, slightly awkward expression (not smiling, not frowning); on the right a three-quarter view with a natural relaxed smile. Slate blue-grey knit cardigan over a cream shirt as in the reference. Flat even pale grey backdrop. Vertical 2:3 canvas.
+Portrait native 1024 × 1536 or larger. Two separate busts side by side, equal size, lined up at eye level, on a uniform light gray field with no boxes or labels. Preserve his slightly unruly side-parted locks, jaw, brown irises, pointed cardigan collar and shirt neckline. Left portrait is looking squarely into the camera caught off guard, relaxed level eyebrows and a straight mouth. Right portrait turns thirty degrees toward the left and gives a candid, slightly broader warm smile with lips just parted, softer eyelids. Both hair silhouettes fully inside the canvas. No props.
+
+参考图（依次）　art/ref/hero.png
+工具　OpenAI ImageGen（内置）
+生成日期　2026-12-17 UTC
+重试次数　0
+参考图背景　浅灰底

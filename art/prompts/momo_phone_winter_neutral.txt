@@ -1,0 +1,11 @@
+Original premium anime visual-novel illustration for a quiet contemporary slice-of-life story about two adults in ordinary working life. Refined thin softly colored linework, soft painterly cel shading with gentle gradients, low-to-medium saturation palette of peach, misty apricot, ivory, warm wood, winter blue and tea brown, natural light decided by the scene, believable everyday objects and materials. Restrained, calm, lived-in mood. No sparkles, no floating hearts, no glow filter, no lens flare. No text, letters, numbers, logos, watermark, signature, border or UI.
+Use case: identity-preserve. Create a new pose of the SAME chibi shown in reference image 1: Taoyin in her non-physical phone form: the same adult goddess drawn as a 2.5-head chibi mascot with small fluffy white feather wings. Short apricot-gold bob with peach-pink inner streaks, heart-shaped ahoge, rose-pink eyes, small fang, gold heart hair clip with crimson ribbon bow on the same side as in the reference (do not mirror), red thread on the wrist. Cute but not infantile: no baby features, no pacifier-like look. Crisp clean outlines readable at small sizes.
+Keep her outfit from reference image 1: a pink zip hoodie with small feather ears on the hood, cream inner top, red tiered skirt, white socks and pink sneakers. Reference image 2 confirms the face and hair colors.
+Full body including the wings, floating upright in a simple relaxed pose with both hands resting in front of her, facing the viewer. Expression: neutral and calm with a small closed-mouth smile. Square 1:1 canvas, transparent background (or flat even #e9e6e8), no ground shadow, single character.
+Largest native square transparent PNG. Keep the single gold heart clip and red ribbon at the viewer's LEFT temple separate from the pair of tiny white feather tufts. Her left wrist, viewer's RIGHT, shows a red thread tied in a bow. Hands lightly gathered at her waist. Both legs hang down naturally, ankles close, toes slightly down. Leave air around all wing tips, shoes and heart-shaped hair strand. No props, no actual phone, no pointing or wink.
+
+参考图（依次）　art/ref/momo_phone_hoodie.png、art/ref/momo_adult_f1.png
+工具　OpenAI ImageGen（内置）
+生成日期　2026-12-17 UTC
+重试次数　0
+立绘背景　透明 PNG
