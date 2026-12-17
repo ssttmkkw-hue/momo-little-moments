@@ -26,9 +26,15 @@
 8. [技术实现与剧本转写规范](docs/05_TECHNICAL_SPEC.md)
 9. [制作里程碑与验收](docs/06_DELIVERY_AND_QA.md)
 
-## 交给美术外包方
+## 交给 Codex 生图
 
-美术由外包方制作，开发 AI 不负责生图。**[美术外包需求单](docs/07_ART_OUTSOURCING_BRIEF.md)** 是给外包方的完整需求，读这一份即可开工。本作只做竖屏；需求单与 `docs/02`、`docs/03` 有出入时以需求单为准，差异列在其第 11 节。
+美术由 Codex 用内置生图工具制作，开发 AI 不负责生图。给 Codex 一句话即可：「阅读 `docs/08_CODEX_ART_TASK.md`，从批次 0 开始执行。」
+
+- **[Codex 生图任务书](docs/08_CODEX_ART_TASK.md)**：怎么做、逐张提示词、存放位置、自检和汇报。每个批次做完会停下等确认。
+- [美术需求单](docs/07_ART_OUTSOURCING_BRIEF.md)：画什么、画成什么样、验收标准。
+- [`art/`](art/README.md)：参考图、产出和逐张状态表。
+
+本作只做竖屏，共 84 张；需求单与 `docs/02`、`docs/03` 有出入时以需求单为准，差异列在其第 11 节。
 
 本仓库内 V0.02 及开发交接包优先于前作过时规格。原项目 [heart-tutoring](https://github.com/ssttmkkw-hue/heart-tutoring) 只读参考，不修改、不整仓复制、不继承其 AI 撮合系统。
 
