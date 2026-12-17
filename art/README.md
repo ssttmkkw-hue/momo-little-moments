@@ -48,14 +48,14 @@
 | `cg_c01_newyear_photo` | `cg/cg_c01_newyear_photo.png` | approved | 941×1672 |  |
 | `cg_c03_noodle_shop` | `cg/cg_c03_noodle_shop.png` | approved | 941×1672 |  |
 | `cg_c03_lamp` | `cg/cg_c03_lamp.png` | approved | 941×1672 |  |
-| `cg_c06_rain_window` | `cg/cg_c06_rain_window.png` | needs_review | 941×1672 | 窗帘改为束起，裙子改及膝，见 [回修单](reviews/batch-1.md) |
-| `cg_c06_leaning` | `cg/cg_c06_leaning.png` | needs_review | 941×1672 | 用新定稿的雨窗图重做，橘子保持同一颗，见 [回修单](reviews/batch-1.md) |
+| `cg_c06_rain_window` | `cg/cg_c06_rain_window.png` | done | 941×1672 | 回修，窗帘中段束起，茶棕裙改及膝，保留半剥的橘子 |
+| `cg_c06_leaning` | `cg/cg_c06_leaning.png` | done | 941×1672 | 回修，以本次雨窗定稿为底，窗帘绑带、半剥的橘子和裙摆位置一致 |
 | `momo_adult_work_listening` | `sprites/momo_adult_work_listening.png` | approved | 1024×1536 | 透明 PNG |
 | `momo_adult_work_smile` | `sprites/momo_adult_work_smile.png` | approved | 1024×1536 | 透明 PNG |
-| `momo_adult_work_proud` | `sprites/momo_adult_work_proud.png` | needs_review | 1024×1536 | 透明通道损坏（完全透明 0%），重做，见 [回修单](reviews/batch-1.md) |
-| `momo_adult_work_tired` | `sprites/momo_adult_work_tired.png` | needs_review | 1024×1536 | 透明通道损坏（完全透明 0%），重做，见 [回修单](reviews/batch-1.md) |
-| `momo_adult_work_unsure` | `sprites/momo_adult_work_unsure.png` | needs_review | 1024×1536 | 透明通道损坏（完全透明 0%），重做，见 [回修单](reviews/batch-1.md) |
-| `momo_adult_work_sulky` | `sprites/momo_adult_work_sulky.png` | needs_review | 1024×1536 | 透明通道损坏（完全透明 0%），重做，见 [回修单](reviews/batch-1.md) |
+| `momo_adult_work_proud` | `sprites/momo_adult_work_proud.png` | done | 1024×1536 | 回修，透明 PNG，α < 16 占 57.429%，四角 α 0、0、0、0，下巴微抬 |
+| `momo_adult_work_tired` | `sprites/momo_adult_work_tired.png` | done | 1024×1536 | 回修，透明 PNG，α < 16 占 57.534%，四角 α 0、0、0、0 |
+| `momo_adult_work_unsure` | `sprites/momo_adult_work_unsure.png` | done | 1024×1536 | 回修，透明 PNG，α < 16 占 57.355%，四角 α 0、0、0、0 |
+| `momo_adult_work_sulky` | `sprites/momo_adult_work_sulky.png` | done | 1024×1536 | 回修，透明 PNG，α < 16 占 57.628%，四角 α 0、0、0、0 |
 | `momo_adult_work_relieved` | `sprites/momo_adult_work_relieved.png` | approved | 1024×1536 | 透明 PNG |
 | `momo_phone_winter_proud` | `sprites/momo_phone_winter_proud.png` | approved | 1254×1254 | 透明 PNG |
 | `momo_phone_winter_pout` | `sprites/momo_phone_winter_pout.png` | approved | 1254×1254 | 透明 PNG |
@@ -64,9 +64,9 @@
 | `momo_phone_winter_blank` | `sprites/momo_phone_winter_blank.png` | approved | 1254×1254 | 透明 PNG |
 | `momo_phone_winter_tired` | `sprites/momo_phone_winter_tired.png` | approved | 1254×1254 | 透明 PNG |
 | `momo_phone_winter_surprised` | `sprites/momo_phone_winter_surprised.png` | approved | 1254×1254 | 透明 PNG |
-| `lin_shu_neutral` | `sprites/lin_shu_neutral.png` | needs_review | 1024×1536 | 包、背带、扣子与另两张对不上，以 `lin_shu_polite` 为底重做，见 [回修单](reviews/batch-1.md) |
+| `lin_shu_neutral` | `sprites/lin_shu_neutral.png` | done | 1024×1536 | 回修，透明 PNG，α < 16 占 54.070%，四角 α 0、0、0、0，以 `lin_shu_polite` 为底 |
 | `lin_shu_polite` | `sprites/lin_shu_polite.png` | approved | 1024×1536 | 透明 PNG |
-| `lin_shu_sincere` | `sprites/lin_shu_sincere.png` | needs_review | 1024×1536 | 透明通道损坏（完全透明 26%），以 `lin_shu_polite` 为底重做，见 [回修单](reviews/batch-1.md) |
+| `lin_shu_sincere` | `sprites/lin_shu_sincere.png` | done | 1024×1536 | 回修，透明 PNG，α < 16 占 54.017%，四角 α 0、0、0、0，以 `lin_shu_polite` 为底 |
 
 ### 批次 2：全篇其余部分（51 张）
 
@@ -186,3 +186,26 @@
 - 雨窗成对镜头前后对不上：`cg_c06_rain_window`、`cg_c06_leaning`。
 
 具体问题、做法和自检方法见 [回修单](reviews/batch-1.md)。回修通过之前不开始批次 2。
+
+### 批次 1 回修 · 2026-12-18
+
+按 [回修单](reviews/batch-1.md) 重做并自检通过 8 张，均标为 `done`，等待程序侧复验。本次没有仍为 `needs_review` 的图。已通过的 19 张未改动。
+
+**立绘与透明通道实测**　以下 6 张均为 1024×1536 透明 PNG。以 α < 16 计完全透明像素，四角顺序为左上、右上、左下、右下。
+
+| 回修立绘 | 完全透明像素占比 | 四角 α |
+|---|---:|---|
+| [`momo_adult_work_proud`](sprites/momo_adult_work_proud.png) | 57.429% | 0、0、0、0 |
+| [`momo_adult_work_tired`](sprites/momo_adult_work_tired.png) | 57.534% | 0、0、0、0 |
+| [`momo_adult_work_unsure`](sprites/momo_adult_work_unsure.png) | 57.355% | 0、0、0、0 |
+| [`momo_adult_work_sulky`](sprites/momo_adult_work_sulky.png) | 57.628% | 0、0、0、0 |
+| [`lin_shu_neutral`](sprites/lin_shu_neutral.png) | 54.070% | 0、0、0、0 |
+| [`lin_shu_sincere`](sprites/lin_shu_sincere.png) | 54.017% | 0、0、0、0 |
+
+桃音以 `momo_adult_work_neutral`（57.888%）为对照，林舒以本次 `lin_shu_neutral` 为对照，差值均小于 0.6 个百分点。逐张在深色底和浅色底查看，未见黑边、白边或光晕。桃音四张与底图叠看，身体位置稳定，`proud` 下巴微抬。
+
+**林舒三张叠图检查**　以 `lin_shu_polite` 为底重做其余两张。三张两两以 50% 不透明度叠看，包轮廓和前袋缝线、背带、翻领、三颗扣子、握带的手均目视重合。衣料明暗和局部线条略有差异。
+
+**雨窗两张叠图检查**　先定稿 [`cg_c06_rain_window`](cg/cg_c06_rain_window.png)，再以它为唯一参考生成 [`cg_c06_leaning`](cg/cg_c06_leaning.png)，均为 941×1672。两张窗帘均在中段束起，茶棕裙均改为及膝。叠看时，绑带、半剥的橘子、纸巾与橘皮、裙摆、鞋袜、两把椅子、灯、排期板、文件夹和暖气位置重合。桃音自己靠过去，男主仍面朝窗外，没有伸手搂她。
+
+**与回修单的差异及检查范围**　未发现其他未解决的回修项。叠图核对了位置，发丝、针织纹理、雨痕和橘瓣细节仍有轻微差异。未在游戏内测试切换。只提交内置 ImageGen 原图，未改像素，检查用的叠图未提交。实际提示词、参考图、日期和重试次数已追加至 [prompts/](prompts/)。

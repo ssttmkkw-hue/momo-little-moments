@@ -7,3 +7,17 @@ Full bleed native vertical 9:16 at maximum resolution. Strict local edit on this
 工具　OpenAI ImageGen（内置）
 生成日期　2026-12-17 UTC
 重试次数　0
+
+批次 1 回修（基于 571b644）
+
+Original premium anime visual-novel illustration for a quiet contemporary slice-of-life story about two adults in ordinary working life. Refined thin softly colored linework, soft painterly cel shading with gentle gradients, low-to-medium saturation palette of peach, misty apricot, ivory, warm wood, winter blue and tea brown, natural light decided by the scene, believable everyday objects and materials. Restrained, calm, lived-in mood. No sparkles, no floating hearts, no glow filter, no lens flare. No text, letters, numbers, logos, watermark, signature, border or UI.
+Edit of the reference illustration, which is the approved first shot of a matched pair. Keep the camera, framing, lighting, room and every object that is not mentioned below exactly where it is, so the two images can be cross-faded. Change only what is described below.
+She has chosen to lean the side of her head lightly on his shoulder. He has only shifted his posture so that she can rest steadily; he does not put an arm around her and keeps looking at the window. Both remain seated on their own chairs and both chairs stay visible. She still holds the rest of the orange. Her expression is quiet with a small hint of relief; her eyes may be lowered. Natural neck and shoulder anatomy. No embrace, no tears streaming, no hearts, no glow.
+She holds the very same half-peeled orange as in reference image 1, with the same or fewer segments left, never a whole unpeeled orange. The tissue with the peel stays in the same place on her lap. The curtain, its tieback, the lamp, the schedule board, the binders, the heater and both chairs are unchanged. Her heart-shaped ahoge stays an open strand of hair, not a closed floating ring.
+Portrait 9:16. Full bleed native vertical 9:16 at maximum resolution. Strictly local change around their shoulders and her head: she tilts LEFT to make clear contact with his right shoulder, resting her head there, her eyes peacefully closed, her profile still pointing to the right. Retain the golden heart clip and slender red ribbon visibly on the near side, the open curl growing out of the crown, no floating shapes. Man remains seen from behind only, relaxed arms down. Lock the lower half of the image exactly as supplied, especially the two hands and the SAME partially peeled mandarin with exposed wedges and folded peel in exactly the original position just left of the heater. Her thin red thread stays on her LEFT wrist only, the far wrist to the left of the fruit. Freeze the knee-length skirt and folds, legs, socks, shoes, tissue, both chairs and their backs, and all background details including tied curtain and rain. No other changes, no zoom or camera movement.
+
+参考图（依次）　art/cg/cg_c06_rain_window.png（本次回修定稿）
+工具　OpenAI ImageGen（内置）
+生成日期　2026-12-18 JST
+重试次数　0
+原生尺寸　941×1672
