@@ -28,45 +28,45 @@
 
 | ID | 文件 | 状态 | 实际尺寸 | 备注 |
 |---|---|---|---|---|
-| `momo_adult_work_neutral` | `sprites/momo_adult_work_neutral.png` | done | 1024×1536 | 透明 PNG |
-| `momo_phone_winter_neutral` | `sprites/momo_phone_winter_neutral.png` | done | 1254×1254 | 透明 PNG |
-| `bg_momo_room_day` | `bg/bg_momo_room_day.png` | done | 941×1672 |  |
-| `bg_agency_day` | `bg/bg_agency_day.png` | done | 941×1672 |  |
-| `bg_street_summer` | `bg/bg_street_summer.png` | done | 941×1672 |  |
+| `momo_adult_work_neutral` | `sprites/momo_adult_work_neutral.png` | approved | 1024×1536 | 透明 PNG |
+| `momo_phone_winter_neutral` | `sprites/momo_phone_winter_neutral.png` | approved | 1254×1254 | 透明 PNG |
+| `bg_momo_room_day` | `bg/bg_momo_room_day.png` | approved | 941×1672 |  |
+| `bg_agency_day` | `bg/bg_agency_day.png` | approved | 941×1672 |  |
+| `bg_street_summer` | `bg/bg_street_summer.png` | approved | 941×1672 |  |
 
-另有 `ref/hero_ref.png`（男主参考，不计入素材）：done，1024×1536
+另有 `ref/hero_ref.png`（男主参考，不计入素材）：approved，1024×1536
 
 ### 批次 1：纵切（第一、三、六章）（27 张）
 
 | ID | 文件 | 状态 | 实际尺寸 | 备注 |
 |---|---|---|---|---|
-| `bg_momo_room_day_scarf` | `bg/bg_momo_room_day_scarf.png` | done | 941×1672 |  |
-| `bg_momo_room_night` | `bg/bg_momo_room_night.png` | done | 941×1672 |  |
-| `bg_agency_night` | `bg/bg_agency_night.png` | done | 941×1672 |  |
-| `bg_agency_rain` | `bg/bg_agency_rain.png` | done | 941×1672 |  |
-| `cg_c01_scarf_balcony` | `cg/cg_c01_scarf_balcony.png` | done | 941×1672 |  |
-| `cg_c01_newyear_photo` | `cg/cg_c01_newyear_photo.png` | done | 941×1672 |  |
-| `cg_c03_noodle_shop` | `cg/cg_c03_noodle_shop.png` | done | 941×1672 |  |
-| `cg_c03_lamp` | `cg/cg_c03_lamp.png` | done | 941×1672 |  |
-| `cg_c06_rain_window` | `cg/cg_c06_rain_window.png` | done | 941×1672 |  |
-| `cg_c06_leaning` | `cg/cg_c06_leaning.png` | done | 941×1672 |  |
-| `momo_adult_work_listening` | `sprites/momo_adult_work_listening.png` | done | 1024×1536 | 透明 PNG |
-| `momo_adult_work_smile` | `sprites/momo_adult_work_smile.png` | done | 1024×1536 | 透明 PNG |
-| `momo_adult_work_proud` | `sprites/momo_adult_work_proud.png` | done | 1024×1536 | 透明 PNG |
-| `momo_adult_work_tired` | `sprites/momo_adult_work_tired.png` | done | 1024×1536 | 透明 PNG |
-| `momo_adult_work_unsure` | `sprites/momo_adult_work_unsure.png` | done | 1024×1536 | 透明 PNG |
-| `momo_adult_work_sulky` | `sprites/momo_adult_work_sulky.png` | done | 1024×1536 | 透明 PNG |
-| `momo_adult_work_relieved` | `sprites/momo_adult_work_relieved.png` | done | 1024×1536 | 透明 PNG |
-| `momo_phone_winter_proud` | `sprites/momo_phone_winter_proud.png` | done | 1254×1254 | 透明 PNG |
-| `momo_phone_winter_pout` | `sprites/momo_phone_winter_pout.png` | done | 1254×1254 | 透明 PNG |
-| `momo_phone_winter_smile` | `sprites/momo_phone_winter_smile.png` | done | 1254×1254 | 透明 PNG |
-| `momo_phone_winter_curious` | `sprites/momo_phone_winter_curious.png` | done | 1254×1254 | 透明 PNG |
-| `momo_phone_winter_blank` | `sprites/momo_phone_winter_blank.png` | done | 1254×1254 | 透明 PNG |
-| `momo_phone_winter_tired` | `sprites/momo_phone_winter_tired.png` | done | 1254×1254 | 透明 PNG |
-| `momo_phone_winter_surprised` | `sprites/momo_phone_winter_surprised.png` | done | 1254×1254 | 透明 PNG |
-| `lin_shu_neutral` | `sprites/lin_shu_neutral.png` | done | 1024×1536 | 透明 PNG |
-| `lin_shu_polite` | `sprites/lin_shu_polite.png` | done | 1024×1536 | 透明 PNG |
-| `lin_shu_sincere` | `sprites/lin_shu_sincere.png` | done | 1024×1536 | 透明 PNG |
+| `bg_momo_room_day_scarf` | `bg/bg_momo_room_day_scarf.png` | approved | 941×1672 |  |
+| `bg_momo_room_night` | `bg/bg_momo_room_night.png` | approved | 941×1672 |  |
+| `bg_agency_night` | `bg/bg_agency_night.png` | approved | 941×1672 |  |
+| `bg_agency_rain` | `bg/bg_agency_rain.png` | approved | 941×1672 |  |
+| `cg_c01_scarf_balcony` | `cg/cg_c01_scarf_balcony.png` | approved | 941×1672 |  |
+| `cg_c01_newyear_photo` | `cg/cg_c01_newyear_photo.png` | approved | 941×1672 |  |
+| `cg_c03_noodle_shop` | `cg/cg_c03_noodle_shop.png` | approved | 941×1672 |  |
+| `cg_c03_lamp` | `cg/cg_c03_lamp.png` | approved | 941×1672 |  |
+| `cg_c06_rain_window` | `cg/cg_c06_rain_window.png` | needs_review | 941×1672 | 窗帘改为束起，裙子改及膝，见 [回修单](reviews/batch-1.md) |
+| `cg_c06_leaning` | `cg/cg_c06_leaning.png` | needs_review | 941×1672 | 用新定稿的雨窗图重做，橘子保持同一颗，见 [回修单](reviews/batch-1.md) |
+| `momo_adult_work_listening` | `sprites/momo_adult_work_listening.png` | approved | 1024×1536 | 透明 PNG |
+| `momo_adult_work_smile` | `sprites/momo_adult_work_smile.png` | approved | 1024×1536 | 透明 PNG |
+| `momo_adult_work_proud` | `sprites/momo_adult_work_proud.png` | needs_review | 1024×1536 | 透明通道损坏（完全透明 0%），重做，见 [回修单](reviews/batch-1.md) |
+| `momo_adult_work_tired` | `sprites/momo_adult_work_tired.png` | needs_review | 1024×1536 | 透明通道损坏（完全透明 0%），重做，见 [回修单](reviews/batch-1.md) |
+| `momo_adult_work_unsure` | `sprites/momo_adult_work_unsure.png` | needs_review | 1024×1536 | 透明通道损坏（完全透明 0%），重做，见 [回修单](reviews/batch-1.md) |
+| `momo_adult_work_sulky` | `sprites/momo_adult_work_sulky.png` | needs_review | 1024×1536 | 透明通道损坏（完全透明 0%），重做，见 [回修单](reviews/batch-1.md) |
+| `momo_adult_work_relieved` | `sprites/momo_adult_work_relieved.png` | approved | 1024×1536 | 透明 PNG |
+| `momo_phone_winter_proud` | `sprites/momo_phone_winter_proud.png` | approved | 1254×1254 | 透明 PNG |
+| `momo_phone_winter_pout` | `sprites/momo_phone_winter_pout.png` | approved | 1254×1254 | 透明 PNG |
+| `momo_phone_winter_smile` | `sprites/momo_phone_winter_smile.png` | approved | 1254×1254 | 透明 PNG |
+| `momo_phone_winter_curious` | `sprites/momo_phone_winter_curious.png` | approved | 1254×1254 | 透明 PNG |
+| `momo_phone_winter_blank` | `sprites/momo_phone_winter_blank.png` | approved | 1254×1254 | 透明 PNG |
+| `momo_phone_winter_tired` | `sprites/momo_phone_winter_tired.png` | approved | 1254×1254 | 透明 PNG |
+| `momo_phone_winter_surprised` | `sprites/momo_phone_winter_surprised.png` | approved | 1254×1254 | 透明 PNG |
+| `lin_shu_neutral` | `sprites/lin_shu_neutral.png` | needs_review | 1024×1536 | 包、背带、扣子与另两张对不上，以 `lin_shu_polite` 为底重做，见 [回修单](reviews/batch-1.md) |
+| `lin_shu_polite` | `sprites/lin_shu_polite.png` | approved | 1024×1536 | 透明 PNG |
+| `lin_shu_sincere` | `sprites/lin_shu_sincere.png` | needs_review | 1024×1536 | 透明通道损坏（完全透明 26%），以 `lin_shu_polite` 为底重做，见 [回修单](reviews/batch-1.md) |
 
 ### 批次 2：全篇其余部分（51 张）
 
@@ -176,3 +176,13 @@
 **检查范围**　逐张目视对照母图、立绘和雨窗成对 CG，核对了两张暗屏、人物特征、姿势与安全区。未做像素叠图或游戏内切换、长屏裁切和手机内容叠加测试。立绘的发丝、针织纹理和色调存在细微差异，留灯图的手机比面馆图小。建议实机验收时关注这些细节。
 
 **需要委托方决定的事**　请确认本批是否通过，重点看雨窗与借肩的动作衔接、两张手机画面和林舒的两种笑容。确认前暂停，未开始批次 2。
+
+### 批次 1 验收 · 2026-12-18（程序侧）
+
+验收对象是 `19498f1`。批次 0 的 5 张和 `ref/hero_ref.png` 通过，六组都采用主选。批次 1 的 27 张里 19 张通过，状态改为 `approved`；8 张回修，状态改为 `needs_review`：
+
+- 透明通道损坏：`momo_adult_work_proud`、`momo_adult_work_tired`、`momo_adult_work_unsure`、`momo_adult_work_sulky`、`lin_shu_sincere`。
+- 林舒三张身体不一致：`lin_shu_neutral`。
+- 雨窗成对镜头前后对不上：`cg_c06_rain_window`、`cg_c06_leaning`。
+
+具体问题、做法和自检方法见 [回修单](reviews/batch-1.md)。回修通过之前不开始批次 2。
