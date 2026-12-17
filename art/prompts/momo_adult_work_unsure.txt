@@ -1,0 +1,10 @@
+Original premium anime visual-novel illustration for a quiet contemporary slice-of-life story about two adults in ordinary working life. Refined thin softly colored linework, soft painterly cel shading with gentle gradients, low-to-medium saturation palette of peach, misty apricot, ivory, warm wood, winter blue and tea brown, natural light decided by the scene, believable everyday objects and materials. Restrained, calm, lived-in mood. No sparkles, no floating hearts, no glow filter, no lens flare. No text, letters, numbers, logos, watermark, signature, border or UI.
+Expression edit of the approved sprite. Reference image 1 is the exact sprite to edit. Keep the canvas size, framing, character size and position, head position, outfit, colors, line weight, lighting and background exactly identical. Change only the facial expression and, where stated, a minimal shoulder or hand adjustment, so that swapping the two images in a scene reads as the same person changing expression. Do not change the hairstyle, the hair ornaments or their side.
+Expression: about to say something and holding it back: brows slightly drawn, eyes lowered to one side, lips parted a little.
+True transparent 2:3 vertical PNG, 1024 x 1536. Keep every nonfacial detail fixed including the exact outer hair silhouette, golden heart and red ribbon on viewer left, thin tied red thread on viewer right wrist, fingers, pocket seams, hem, camera scale and original transparent cutout. Her rose eyes glance distinctly down to the viewer's left, eyebrows pinched slightly upward at center, a very small parting between her lips mid-thought. No tears.
+
+参考图（依次）　art/sprites/momo_adult_work_neutral.png
+工具　OpenAI ImageGen（内置）
+生成日期　2026-12-17 UTC
+重试次数　0
+立绘背景　透明 PNG

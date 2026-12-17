@@ -1,0 +1,9 @@
+Original premium anime visual-novel illustration for a quiet contemporary slice-of-life story about two adults in ordinary working life. Refined thin softly colored linework, soft painterly cel shading with gentle gradients, low-to-medium saturation palette of peach, misty apricot, ivory, warm wood, winter blue and tea brown, natural light decided by the scene, believable everyday objects and materials. Restrained, calm, lived-in mood. No sparkles, no floating hearts, no glow filter, no lens flare. No text, letters, numbers, logos, watermark, signature, border or UI.
+Lighting and season edit of the reference background. Keep the camera, perspective, architecture, furniture and every object in exactly the same position and shape. Change only the time of day, weather, season and lighting as described below. No people.
+Winter night. The window is dark blue. The amber desk lamp is on and is the only light source, giving a warm pool of light on the table and the opposite chair; the rest of the room falls into soft shadow.
+Full bleed native vertical 9:16 at maximum resolution. Relight the provided plate in place. Keep the bare chair and charging cradle empty, no scarf, no phone, no new props. Preserve the flower, heater, shelf, empty oak tabletop and all contours at their exact original coordinates. Single tungsten bulb in amber lamp, gentle falloff on the wood and dark winter blue beyond the glass, readable shadows.
+
+参考图（依次）　art/bg/bg_momo_room_day.png
+工具　OpenAI ImageGen（内置）
+生成日期　2026-12-17 UTC
+重试次数　0
