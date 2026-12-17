@@ -1,6 +1,6 @@
 # 原创美术生产清单与生图提示词
 
-> 2026-12-17 更新：美术改由外包方制作，且只做竖屏。正式的清单、规格和数量见 [`07_ART_OUTSOURCING_BRIEF.md`](07_ART_OUTSOURCING_BRIEF.md)，与本文有出入时以它为准。本文保留作画面描述的补充参考。
+> 2026-12-17 更新：美术由 Codex 生图，且只做竖屏。正式的清单、规格和数量见 [`07_ART_OUTSOURCING_BRIEF.md`](07_ART_OUTSOURCING_BRIEF.md)，逐张提示词和执行方式见 [`08_CODEX_ART_TASK.md`](08_CODEX_ART_TASK.md)，与本文有出入时以它们为准。本文的提示词不再直接使用。
 
 **目的不是让开发 AI 重新设计桃音，而是让已经认得出的桃音拥有本篇需要的成年生活姿态、表情、季节和真实的同一空间。** 本文是制作任务单，暂未生成或批准任何新素材。先执行 `01_REFERENCE_AND_ASSET_INHERITANCE.md` 的实图确认与溯源。
 
