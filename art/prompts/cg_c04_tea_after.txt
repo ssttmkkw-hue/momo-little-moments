@@ -1,0 +1,10 @@
+Original premium anime visual-novel illustration for a quiet contemporary slice-of-life story about two adults in ordinary working life. Refined thin softly colored linework, soft painterly cel shading with gentle gradients, low-to-medium saturation palette of peach, misty apricot, ivory, warm wood, winter blue and tea brown, natural light decided by the scene, believable everyday objects and materials. Restrained, calm, lived-in mood. No sparkles, no floating hearts, no glow filter, no lens flare. No text, letters, numbers, logos, watermark, signature, border or UI.
+Edit of the reference illustration, which is the approved first shot of a matched pair. Keep the camera, framing, lighting, room and every object that is not mentioned below exactly where it is, so the two images can be cross-faded. Change only what is described below.
+The woman is no longer there and her chair is empty. Her cup now has a lid on it and has been moved to the center of the table; it is still partly full. Everything else, including the viewer's cup, the teapot, the chocolates, the phone, the lamp and the light, stays exactly as it was. Quiet negative space. This shows that her time in physical form has ended for today; it is not a farewell and must not look sad or ominous.
+Full bleed native vertical 9:16 at maximum resolution. Remove only the woman, reveal the wooden chair with vertical spindles. Set her little handleless ivory tea cup with an ivory lid in the narrow space right behind the phone, between the teapot and chocolate box. Keep both mugs distinct. Exactly six chocolates. Do not shift, resize or repaint any of the existing objects or the background. Same exact blank black horizontal phone screen.
+
+参考图（依次）　art/cg/cg_c04_tea_before.png
+工具　OpenAI ImageGen（内置）
+生成日期　2026-12-18 JST
+重试次数　0
+原生尺寸　941×1672

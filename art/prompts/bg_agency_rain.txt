@@ -1,0 +1,15 @@
+Original premium anime visual-novel illustration for a quiet contemporary slice-of-life story about two adults in ordinary working life. Refined thin softly colored linework, soft painterly cel shading with gentle gradients, low-to-medium saturation palette of peach, misty apricot, ivory, warm wood, winter blue and tea brown, natural light decided by the scene, believable everyday objects and materials. Restrained, calm, lived-in mood. No sparkles, no floating hearts, no glow filter, no lens flare. No text, letters, numbers, logos, watermark, signature, border or UI.
+Lighting and season edit of the reference background. Keep the camera, perspective, architecture, furniture and every object in exactly the same position and shape. Change only the time of day, weather, season and lighting as described below. No people.
+An overcast afternoon in mid-March. Fine rain runs down the window glass. Cool subdued daylight from outside with a gentle warm fill from the room lights.
+Full bleed native vertical 9:16 at maximum resolution. Locked camera; keep every line of the indoor plate in place, especially the grid with no marks, wheeled heater and empty bentwood chairs. The defining visual is clearly readable rainwater on both panes: silver winding vertical trails from merging beads, larger drops catching side light, wet glass gently distorting the soft blue-gray houses and leafless branches behind it. No snow. Cool blue afternoon ambient light fills the room with the warm desk lamp as counterpoint.
+
+参考图（依次）　art/bg/bg_agency_day.png
+工具　OpenAI ImageGen（内置）
+生成日期　2026-12-17 UTC
+重试次数　1
+
+未采用稿 1（窗玻璃上雨痕较淡，缩小后难以辨认）
+Original premium anime visual-novel illustration for a quiet contemporary slice-of-life story about two adults in ordinary working life. Refined thin softly colored linework, soft painterly cel shading with gentle gradients, low-to-medium saturation palette of peach, misty apricot, ivory, warm wood, winter blue and tea brown, natural light decided by the scene, believable everyday objects and materials. Restrained, calm, lived-in mood. No sparkles, no floating hearts, no glow filter, no lens flare. No text, letters, numbers, logos, watermark, signature, border or UI.
+Lighting and season edit of the reference background. Keep the camera, perspective, architecture, furniture and every object in exactly the same position and shape. Change only the time of day, weather, season and lighting as described below. No people.
+An overcast afternoon in mid-March. Fine rain runs down the window glass. Cool subdued daylight from outside with a gentle warm fill from the room lights.
+Full bleed native vertical 9:16 at maximum resolution. Exact location edit, locked framing. Retain the empty grid, heater, chairs, desk and every other furnishing in place. Show fine droplets and thin winding rivulets on the glass, wet bare branches with first tiny buds, the same distant houses softly diffused, no snow. Subtle warm ceiling light, ordinary quiet rainy workday.

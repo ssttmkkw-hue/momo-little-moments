@@ -1,0 +1,24 @@
+Original premium anime visual-novel illustration for a quiet contemporary slice-of-life story about two adults in ordinary working life. Refined thin softly colored linework, soft painterly cel shading with gentle gradients, low-to-medium saturation palette of peach, misty apricot, ivory, warm wood, winter blue and tea brown, natural light decided by the scene, believable everyday objects and materials. Restrained, calm, lived-in mood. No sparkles, no floating hearts, no glow filter, no lens flare. No text, letters, numbers, logos, watermark, signature, border or UI.
+Expression edit of the approved sprite. Reference image 1 is the exact sprite to edit. Keep the canvas size, framing, character size and position, head position, outfit, colors, line weight, lighting and background exactly identical. Change only the facial expression and, where stated, a minimal shoulder or hand adjustment, so that swapping the two images in a scene reads as the same person changing expression. Do not change the hairstyle, the hair ornaments or their side.
+Expression: a small sincere smile, a little bittersweet, eyes relaxed.
+True transparent 2:3 vertical PNG, 1024 x 1536. Keep the original transparent cutout exactly aligned in every nonfacial detail, including the fringe, shoulders, tote, hands and hem. The smile now reaches her eyes, lids curving warmly, cheeks gently lifting, inner brows easing upward with a trace of wistfulness. A genuine graceful closed-lip smile. No tears or added marks. Change only facial features and preserve the original dark coat tone.
+
+参考图（依次）　art/sprites/lin_shu_neutral.png
+工具　OpenAI ImageGen（内置）
+生成日期　2026-12-17 UTC
+重试次数　0
+立绘背景　透明 PNG
+
+批次 1 回修（基于 571b644）
+
+Original premium anime visual-novel illustration for a quiet contemporary slice-of-life story about two adults in ordinary working life. Refined thin softly colored linework, soft painterly cel shading with gentle gradients, low-to-medium saturation palette of peach, misty apricot, ivory, warm wood, winter blue and tea brown, natural light decided by the scene, believable everyday objects and materials. Restrained, calm, lived-in mood. No sparkles, no floating hearts, no glow filter, no lens flare. No text, letters, numbers, logos, watermark, signature, border or UI.
+Expression edit of the approved sprite. Reference image 1 is the exact sprite to edit. Keep the canvas size, framing, character size and position, head position, outfit, colors, line weight, lighting and background exactly identical. Change only the facial expression and, where stated, a minimal shoulder or hand adjustment, so that swapping the two images in a scene reads as the same person changing expression. Do not change the hairstyle, the hair ornaments or their side.
+Expression: a small sincere smile, a little bittersweet, eyes relaxed.
+Exact 1024 × 1536 portrait expression edit, aligned to the reference. Isolated game sprite on a truly transparent PNG alpha background. Completely clear zero-alpha pixels everywhere outside the silhouette, including every corner. No background artwork, no halo, no lighting behind the figure, no matte, no shadow. Preserve the original transparent cutout and all body details unchanged. Local retouch ONLY inside the face. All pixels outside eyes, eyebrows and lips should stay identical. Freeze her pose, scale, head tilt, dark hair, shirt, coat including both lapel outlines and all three buttons, bag height and contour and pocket seam, strap exactly as wide and curved in precisely its original place, and the hand holding it. Preserve both hands, fingers, and coat hem exactly. Both eyes open. Compared with her polite expression, soften and slightly narrow both eyes with warmth, ease the inner brows up just a trace, and lift both mouth corners in a genuine but restrained, wistful closed-lip smile. No tears.
+
+参考图（依次）　art/sprites/lin_shu_polite.png
+工具　OpenAI ImageGen（内置）
+生成日期　2026-12-18 JST
+重试次数　0
+原生尺寸　1024×1536
+立绘背景　透明 PNG，α < 16 占 54.017%，四角 α 0、0、0、0

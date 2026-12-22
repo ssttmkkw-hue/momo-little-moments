@@ -1,0 +1,10 @@
+Original premium anime visual-novel illustration for a quiet contemporary slice-of-life story about two adults in ordinary working life. Refined thin softly colored linework, soft painterly cel shading with gentle gradients, low-to-medium saturation palette of peach, misty apricot, ivory, warm wood, winter blue and tea brown, natural light decided by the scene, believable everyday objects and materials. Restrained, calm, lived-in mood. No sparkles, no floating hearts, no glow filter, no lens flare. No text, letters, numbers, logos, watermark, signature, border or UI.
+Lighting and season edit of the reference background. Keep the camera, perspective, architecture, furniture and every object in exactly the same position and shape. Change only the time of day, weather, season and lighting as described below. No people.
+Late May at twilight. Soft early-summer blue outside the window, the amber desk lamp on. Leafy green visible outside instead of the winter sky.
+Full bleed native vertical 9:16 at maximum resolution. Keep the foreground wood table completely clear except for the same lamp and empty charging stand. Freeze the chair, window, potted flowers, heater, curtains, basket and sofa. No snow. Blue hour, cool leafy branches outside and a small pool of warm amber light from the bulb on the wood. Do not add objects.
+
+参考图（依次）　art/bg/bg_momo_room_day.png
+工具　OpenAI ImageGen（内置）
+生成日期　2026-12-18 JST
+重试次数　0
+原生尺寸　941×1672

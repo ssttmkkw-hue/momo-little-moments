@@ -1,0 +1,10 @@
+Original premium anime visual-novel illustration for a quiet contemporary slice-of-life story about two adults in ordinary working life. Refined thin softly colored linework, soft painterly cel shading with gentle gradients, low-to-medium saturation palette of peach, misty apricot, ivory, warm wood, winter blue and tea brown, natural light decided by the scene, believable everyday objects and materials. Restrained, calm, lived-in mood. No sparkles, no floating hearts, no glow filter, no lens flare. No text, letters, numbers, logos, watermark, signature, border or UI.
+Environment illustration composed from scratch in native vertical portrait 9:16 for a mobile visual novel. No people, no characters. Measured from the top: keep y=0-8% visually quiet for a menu; y=23-57% is where a large character sprite's head will be overlaid, so keep this band low-contrast and uncluttered in the center; y=68-100% sits behind a dialogue box and should hold only quiet floor, table edge or furniture bases. Keep everything that identifies the place inside the central 80% of the width. Clean believable perspective, coherent depth, an ordinary modest real place, not luxurious.
+The rest corner of the same agency as the reference: a small low table with two simple seats, a shelf with a kettle and a microwave. Soft noon light in early April.
+Full bleed native vertical 9:16 at maximum resolution. A different, small staff break room, not the office pictured. Borrow its warm pale oak and plaster materials and light only. Two low upholstered seats facing each other across an empty low wood coffee table. A compact microwave with unmarked dials and a kettle on a utility shelf to one side, muted spring greenery beyond a side window. No reception desk, no board, no binders or laptop.
+
+参考图（依次）　art/bg/bg_agency_day.png
+工具　OpenAI ImageGen（内置）
+生成日期　2026-12-18 JST
+重试次数　0
+原生尺寸　941×1672
