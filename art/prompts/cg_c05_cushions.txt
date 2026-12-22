@@ -1,0 +1,10 @@
+Original premium anime visual-novel illustration for a quiet contemporary slice-of-life story about two adults in ordinary working life. Refined thin softly colored linework, soft painterly cel shading with gentle gradients, low-to-medium saturation palette of peach, misty apricot, ivory, warm wood, winter blue and tea brown, natural light decided by the scene, believable everyday objects and materials. Restrained, calm, lived-in mood. No sparkles, no floating hearts, no glow filter, no lens flare. No text, letters, numbers, logos, watermark, signature, border or UI.
+Edit of the reference illustration, which is the approved first shot of a matched pair. Keep the camera, framing, lighting, room and every object that is not mentioned below exactly where it is, so the two images can be cross-faded. Change only what is described below.
+Both people are gone. The sofa is empty: two cushions sit side by side, and one of them still keeps a shallow dent where someone was leaning. The sunlight, the side table and the box of chocolates stay exactly as they were.
+Full bleed native vertical 9:16 at maximum resolution. Remove every trace of the two people and their clothes. Keep the loose cream pillow in the exact same place and reveal a second matching pillow just beside it where she was sitting. Show a subtle visible depression in that second pillow from her weight. Precisely preserve the sofa shape and seams, coffee table, end table, open six chocolates, basket, cyclamen, window and sun shadows. Native vertical 941 x 1672 minimum.
+
+参考图（依次）　art/cg/cg_c05_sofa.png
+工具　OpenAI ImageGen（内置）
+生成日期　2026-12-18 JST
+重试次数　0
+原生尺寸　941×1672

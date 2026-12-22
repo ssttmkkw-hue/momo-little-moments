@@ -1,0 +1,11 @@
+Original premium anime visual-novel illustration for a quiet contemporary slice-of-life story about two adults in ordinary working life. Refined thin softly colored linework, soft painterly cel shading with gentle gradients, low-to-medium saturation palette of peach, misty apricot, ivory, warm wood, winter blue and tea brown, natural light decided by the scene, believable everyday objects and materials. Restrained, calm, lived-in mood. No sparkles, no floating hearts, no glow filter, no lens flare. No text, letters, numbers, logos, watermark, signature, border or UI.
+Expression edit of the approved sprite. Reference image 1 is the exact sprite to edit. Keep the canvas size, framing, character size and position, head position, outfit, colors, line weight, lighting and background exactly identical. Change only the facial expression and, where stated, a minimal shoulder or hand adjustment, so that swapping the two images in a scene reads as the same person changing expression. Do not change the hairstyle, the hair ornaments or their side.
+Expression: a deeply contented smile, eyes half closed.
+Vertical 2:3, 1024 x 1536, knee up, hair fully inside frame. Isolated transparent PNG game sprite, completely clear zero-alpha outside the silhouette including all corners and spaces between strands. No background, no lighting behind the figure, no halo, no shadow, no matte. Keep the single open heart hair curl attached to her crown, gold heart clip with red ribbon on viewer left, and thin red string only on her own left wrist (viewer right). Strictly local edit within the face only. Keep all pixels outside eyes, eyebrows and mouth unchanged, including eye placement, head size and position, outline, hair, entire outfit, any accessories, hands, fingers, hem and pose. Relax the eyelids evenly, letting both rosy irises show a little, warm contentment after a sip of tea. No props.
+
+参考图（依次）　art/sprites/momo_adult_winter_neutral.png
+工具　OpenAI ImageGen（内置）
+生成日期　2026-12-18 JST
+重试次数　0
+原生尺寸　1024×1536
+立绘背景　透明 PNG，α < 16 占 55.779%，四角 α 0、0、0、0

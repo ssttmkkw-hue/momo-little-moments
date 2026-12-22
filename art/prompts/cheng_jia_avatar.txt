@@ -1,0 +1,10 @@
+Original premium anime visual-novel illustration for a quiet contemporary slice-of-life story about two adults in ordinary working life. Refined thin softly colored linework, soft painterly cel shading with gentle gradients, low-to-medium saturation palette of peach, misty apricot, ivory, warm wood, winter blue and tea brown, natural light decided by the scene, believable everyday objects and materials. Restrained, calm, lived-in mood. No sparkles, no floating hearts, no glow filter, no lens flare. No text, letters, numbers, logos, watermark, signature, border or UI.
+Head-and-shoulders profile portrait of an original East Asian man aged 32, a field technician at an equipment company. Neat short dark hair, a simple work jacket over a plain shirt, a reserved warm expression and a practical, steady manner. Ordinary and likeable; not clumsy, not a comic or failed-looking character. Front view, plain soft warm-grey backdrop, square 1:1 canvas.
+Square 1:1, soft anime rendering, no labels. Ordinary mature adult, dark eyes, slightly tanned complexion, close-cropped hair, slate work jacket, no badge, no brand, no tools, gentle small closed-mouth smile. Centered with a little air over his hair. Plain opaque warm-grey background.
+
+参考图（依次）　无
+工具　OpenAI ImageGen（内置）
+生成日期　2026-12-18 JST
+重试次数　0
+原生尺寸　1254×1254
+立绘背景　暖灰底头像

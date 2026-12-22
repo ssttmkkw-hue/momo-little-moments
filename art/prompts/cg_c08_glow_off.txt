@@ -1,0 +1,10 @@
+Original premium anime visual-novel illustration for a quiet contemporary slice-of-life story about two adults in ordinary working life. Refined thin softly colored linework, soft painterly cel shading with gentle gradients, low-to-medium saturation palette of peach, misty apricot, ivory, warm wood, winter blue and tea brown, natural light decided by the scene, believable everyday objects and materials. Restrained, calm, lived-in mood. No sparkles, no floating hearts, no glow filter, no lens flare. No text, letters, numbers, logos, watermark, signature, border or UI.
+Edit of the reference illustration, which is the approved first shot of a matched pair. Keep the camera, framing, lighting, room and every object that is not mentioned below exactly where it is, so the two images can be cross-faded. Change only what is described below.
+The golden light and the wings of light have completely faded. She stands exactly as before, an ordinary adult woman in the sunset-lit office, same pose, same expression.
+Full bleed native vertical 9:16 at maximum resolution. Precisely erase both golden feather shapes and their glow behind her shoulders, restoring plain wall, window and surroundings. No wings, no light traces. Keep sunset rays. Do not move or resize any object. Keep the entire adult woman identical including eyes, fingers, red thread on raised left hand, gold heart hair clip, crimson bow, heart curl, curls, cardigan, brown skirt, loafers, floor shadow. No heater. Native 941 x 1672.
+
+参考图（依次）　art/cg/cg_c08_glow.png
+工具　OpenAI ImageGen（内置）
+生成日期　2026-12-22 JST
+重试次数　0
+原生尺寸　941×1672

@@ -1,0 +1,10 @@
+Original premium anime visual-novel illustration for a quiet contemporary slice-of-life story about two adults in ordinary working life. Refined thin softly colored linework, soft painterly cel shading with gentle gradients, low-to-medium saturation palette of peach, misty apricot, ivory, warm wood, winter blue and tea brown, natural light decided by the scene, believable everyday objects and materials. Restrained, calm, lived-in mood. No sparkles, no floating hearts, no glow filter, no lens flare. No text, letters, numbers, logos, watermark, signature, border or UI.
+Lighting and season edit of the reference background. Keep the camera, perspective, architecture, furniture and every object in exactly the same position and shape. Change only the time of day, weather, season and lighting as described below. No people.
+A bright spring day in late March. Sunlight on the window glass, fresh green outside.
+Full bleed native vertical 9:16 at maximum resolution. Retain the exact blank grid, blue and cream binders, lit desk lamp, closed laptop, envelope, round table, both bentwood chairs, tissue box, vase, curtain with tieback and window frame. Snow gone, bare winter branches now sprouting new leaves outside. No text or logos. Keep the wheeled white heater exactly where it is under the window.
+
+参考图（依次）　art/bg/bg_agency_day.png
+工具　OpenAI ImageGen（内置）
+生成日期　2026-12-18 JST
+重试次数　0
+原生尺寸　941×1672

@@ -1,0 +1,10 @@
+Original premium anime visual-novel illustration for a quiet contemporary slice-of-life story about two adults in ordinary working life. Refined thin softly colored linework, soft painterly cel shading with gentle gradients, low-to-medium saturation palette of peach, misty apricot, ivory, warm wood, winter blue and tea brown, natural light decided by the scene, believable everyday objects and materials. Restrained, calm, lived-in mood. No sparkles, no floating hearts, no glow filter, no lens flare. No text, letters, numbers, logos, watermark, signature, border or UI.
+Lighting and season edit of the reference background. Keep the camera, perspective, architecture, furniture and every object in exactly the same position and shape. Change only the time of day, weather, season and lighting as described below. No people.
+A January night. The yellow shop lamps are lit and glow warmly against cold blue air. The cherry tree is bare. The bakery is half shuttered. No people.
+Full bleed native vertical 9:16 at maximum resolution. Preserve every hanging BLANK sign, the pink striped bakery awning on left, blue awning with toy rabbit and bear, stationery, produce and florist, bench and branching lanes exactly in place. No figures or text even in the distance. Lower a horizontal rolling shutter halfway down ONLY over the bakery window on far left. All branches on the tree over the bench completely leafless, delicate winter twigs against a deep indigo night sky.
+
+参考图（依次）　art/bg/bg_street_summer.png
+工具　OpenAI ImageGen（内置）
+生成日期　2026-12-18 JST
+重试次数　0
+原生尺寸　941×1672

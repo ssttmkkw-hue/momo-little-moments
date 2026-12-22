@@ -72,57 +72,57 @@
 
 | ID | 文件 | 状态 | 实际尺寸 | 备注 |
 |---|---|---|---|---|
-| `bg_c05_kitchen` | `bg/bg_c05_kitchen.png` | todo | | |
-| `bg_agency_rest` | `bg/bg_agency_rest.png` | todo | | |
-| `bg_park_may` | `bg/bg_park_may.png` | todo | | |
-| `bg_momo_room_dusk` | `bg/bg_momo_room_dusk.png` | todo | | |
-| `bg_agency_spring` | `bg/bg_agency_spring.png` | todo | | |
-| `bg_agency_sunset` | `bg/bg_agency_sunset.png` | todo | | |
-| `bg_street_winter` | `bg/bg_street_winter.png` | todo | | |
-| `bg_street_spring` | `bg/bg_street_spring.png` | todo | | |
-| `momo_adult_winter_neutral` | `sprites/momo_adult_winter_neutral.png` | todo | | |
-| `momo_adult_winter_surprised` | `sprites/momo_adult_winter_surprised.png` | todo | | |
-| `momo_adult_winter_smile` | `sprites/momo_adult_winter_smile.png` | todo | | |
-| `momo_adult_winter_ouch` | `sprites/momo_adult_winter_ouch.png` | todo | | |
-| `momo_adult_winter_reluctant` | `sprites/momo_adult_winter_reluctant.png` | todo | | |
-| `momo_adult_apron_focused` | `sprites/momo_adult_apron_focused.png` | todo | | |
-| `momo_adult_apron_proud` | `sprites/momo_adult_apron_proud.png` | todo | | |
-| `momo_adult_apron_pout` | `sprites/momo_adult_apron_pout.png` | todo | | |
-| `momo_adult_apron_smile` | `sprites/momo_adult_apron_smile.png` | todo | | |
-| `momo_adult_apron_waiting` | `sprites/momo_adult_apron_waiting.png` | todo | | |
-| `momo_adult_spring_smile` | `sprites/momo_adult_spring_smile.png` | todo | | |
-| `momo_adult_spring_surprised` | `sprites/momo_adult_spring_surprised.png` | todo | | |
-| `momo_adult_spring_proud` | `sprites/momo_adult_spring_proud.png` | todo | | |
-| `momo_adult_spring_shy` | `sprites/momo_adult_spring_shy.png` | todo | | |
-| `momo_adult_spring_caring` | `sprites/momo_adult_spring_caring.png` | todo | | |
-| `momo_adult_summer_smile` | `sprites/momo_adult_summer_smile.png` | todo | | |
-| `momo_adult_summer_excited` | `sprites/momo_adult_summer_excited.png` | todo | | |
-| `momo_adult_summer_proud` | `sprites/momo_adult_summer_proud.png` | todo | | |
-| `momo_adult_summer_thinking` | `sprites/momo_adult_summer_thinking.png` | todo | | |
-| `momo_adult_summer_gentle` | `sprites/momo_adult_summer_gentle.png` | todo | | |
-| `momo_adult_summer_content` | `sprites/momo_adult_summer_content.png` | todo | | |
-| `momo_phone_spring_neutral` | `sprites/momo_phone_spring_neutral.png` | todo | | |
-| `momo_phone_spring_smile` | `sprites/momo_phone_spring_smile.png` | todo | | |
-| `momo_phone_spring_proud` | `sprites/momo_phone_spring_proud.png` | todo | | |
-| `momo_phone_spring_gentle` | `sprites/momo_phone_spring_gentle.png` | todo | | |
-| `wen_ning_neutral` | `sprites/wen_ning_neutral.png` | todo | | |
-| `wen_ning_uneasy` | `sprites/wen_ning_uneasy.png` | todo | | |
-| `wen_ning_smile` | `sprites/wen_ning_smile.png` | todo | | |
-| `bai_yingyue_neutral` | `sprites/bai_yingyue_neutral.png` | todo | | |
-| `bai_yingyue_earnest` | `sprites/bai_yingyue_earnest.png` | todo | | |
-| `bai_yingyue_smile` | `sprites/bai_yingyue_smile.png` | todo | | |
-| `cheng_jia_avatar` | `sprites/cheng_jia_avatar.png` | todo | | |
-| `cg_c04_tea_before` | `cg/cg_c04_tea_before.png` | todo | | |
-| `cg_c04_tea_after` | `cg/cg_c04_tea_after.png` | todo | | |
-| `cg_c05_chocolate` | `cg/cg_c05_chocolate.png` | todo | | |
-| `cg_c05_sofa` | `cg/cg_c05_sofa.png` | todo | | |
-| `cg_c05_cushions` | `cg/cg_c05_cushions.png` | todo | | |
-| `cg_c07_sakura_photo` | `cg/cg_c07_sakura_photo.png` | todo | | |
-| `cg_c07_hand_hold` | `cg/cg_c07_hand_hold.png` | todo | | |
-| `cg_c08_glow` | `cg/cg_c08_glow.png` | todo | | |
-| `cg_c08_glow_off` | `cg/cg_c08_glow_off.png` | todo | | |
-| `cg_c08_relief` | `cg/cg_c08_relief.png` | todo | | |
-| `cg_c08_calendar_end` | `cg/cg_c08_calendar_end.png` | todo | | |
+| `bg_c05_kitchen` | `bg/bg_c05_kitchen.png` | done | 941×1672 | 台面前缘约在画高 59% 处 |
+| `bg_agency_rest` | `bg/bg_agency_rest.png` | done | 941×1672 |  |
+| `bg_park_may` | `bg/bg_park_may.png` | done | 941×1672 |  |
+| `bg_momo_room_dusk` | `bg/bg_momo_room_dusk.png` | done | 941×1672 |  |
+| `bg_agency_spring` | `bg/bg_agency_spring.png` | done | 941×1672 | 保留窗下暖气 |
+| `bg_agency_sunset` | `bg/bg_agency_sunset.png` | done | 941×1672 | 窗下暖气已移走，保留空地 |
+| `bg_street_winter` | `bg/bg_street_winter.png` | done | 941×1672 | 冬夜光枝，面包店卷帘半落 |
+| `bg_street_spring` | `bg/bg_street_spring.png` | done | 941×1672 | 四月黄昏，樱花半开 |
+| `momo_adult_winter_neutral` | `sprites/momo_adult_winter_neutral.png` | done | 1024×1536 | 透明 PNG，α < 16 占 56.258%，四角 α 0、0、0、0 |
+| `momo_adult_winter_surprised` | `sprites/momo_adult_winter_surprised.png` | done | 1024×1536 | 透明 PNG，α < 16 占 55.909%，四角 α 0、0、0、0 |
+| `momo_adult_winter_smile` | `sprites/momo_adult_winter_smile.png` | done | 1024×1536 | 透明 PNG，α < 16 占 55.779%，四角 α 0、0、0、0 |
+| `momo_adult_winter_ouch` | `sprites/momo_adult_winter_ouch.png` | done | 1024×1536 | 透明 PNG，α < 16 占 56.075%，四角 α 0、0、0、0，按 6.2 的烫到表情单眼紧闭 |
+| `momo_adult_winter_reluctant` | `sprites/momo_adult_winter_reluctant.png` | done | 1024×1536 | 透明 PNG，α < 16 占 56.140%，四角 α 0、0、0、0 |
+| `momo_adult_apron_focused` | `sprites/momo_adult_apron_focused.png` | done | 1024×1536 | 透明 PNG，α < 16 占 58.487%，四角 α 0、0、0、0 |
+| `momo_adult_apron_proud` | `sprites/momo_adult_apron_proud.png` | done | 1024×1536 | 透明 PNG，α < 16 占 58.183%，四角 α 0、0、0、0 |
+| `momo_adult_apron_pout` | `sprites/momo_adult_apron_pout.png` | done | 1024×1536 | 透明 PNG，α < 16 占 58.021%，四角 α 0、0、0、0 |
+| `momo_adult_apron_smile` | `sprites/momo_adult_apron_smile.png` | done | 1024×1536 | 透明 PNG，α < 16 占 58.299%，四角 α 0、0、0、0 |
+| `momo_adult_apron_waiting` | `sprites/momo_adult_apron_waiting.png` | done | 1024×1536 | 透明 PNG，α < 16 占 58.341%，四角 α 0、0、0、0 |
+| `momo_adult_spring_smile` | `sprites/momo_adult_spring_smile.png` | done | 1024×1536 | 透明 PNG，α < 16 占 56.382%，四角 α 0、0、0、0 |
+| `momo_adult_spring_surprised` | `sprites/momo_adult_spring_surprised.png` | done | 1024×1536 | 透明 PNG，α < 16 占 56.120%，四角 α 0、0、0、0 |
+| `momo_adult_spring_proud` | `sprites/momo_adult_spring_proud.png` | done | 1024×1536 | 透明 PNG，α < 16 占 56.029%，四角 α 0、0、0、0 |
+| `momo_adult_spring_shy` | `sprites/momo_adult_spring_shy.png` | done | 1024×1536 | 透明 PNG，α < 16 占 55.956%，四角 α 0、0、0、0 |
+| `momo_adult_spring_caring` | `sprites/momo_adult_spring_caring.png` | done | 1024×1536 | 透明 PNG，α < 16 占 55.855%，四角 α 0、0、0、0 |
+| `momo_adult_summer_smile` | `sprites/momo_adult_summer_smile.png` | done | 1024×1536 | 透明 PNG，α < 16 占 58.290%，四角 α 0、0、0、0 |
+| `momo_adult_summer_excited` | `sprites/momo_adult_summer_excited.png` | done | 1024×1536 | 透明 PNG，α < 16 占 57.888%，四角 α 0、0、0、0 |
+| `momo_adult_summer_proud` | `sprites/momo_adult_summer_proud.png` | done | 1024×1536 | 透明 PNG，α < 16 占 57.700%，四角 α 0、0、0、0 |
+| `momo_adult_summer_thinking` | `sprites/momo_adult_summer_thinking.png` | done | 1024×1536 | 透明 PNG，α < 16 占 58.060%，四角 α 0、0、0、0 |
+| `momo_adult_summer_gentle` | `sprites/momo_adult_summer_gentle.png` | done | 1024×1536 | 透明 PNG，α < 16 占 57.734%，四角 α 0、0、0、0 |
+| `momo_adult_summer_content` | `sprites/momo_adult_summer_content.png` | done | 1024×1536 | 透明 PNG，α < 16 占 58.024%，四角 α 0、0、0、0 |
+| `momo_phone_spring_neutral` | `sprites/momo_phone_spring_neutral.png` | done | 1254×1254 | 透明 PNG，α < 16 占 72.298%，四角 α 0、0、0、0，与冬装叠看头身一致，换鞋后鞋底高约 7 px |
+| `momo_phone_spring_smile` | `sprites/momo_phone_spring_smile.png` | done | 1254×1254 | 透明 PNG，α < 16 占 72.416%，四角 α 0、0、0、0 |
+| `momo_phone_spring_proud` | `sprites/momo_phone_spring_proud.png` | done | 1254×1254 | 透明 PNG，α < 16 占 72.038%，四角 α 0、0、0、0 |
+| `momo_phone_spring_gentle` | `sprites/momo_phone_spring_gentle.png` | done | 1254×1254 | 透明 PNG，α < 16 占 72.336%，四角 α 0、0、0、0 |
+| `wen_ning_neutral` | `sprites/wen_ning_neutral.png` | done | 1024×1536 | 透明 PNG，α < 16 占 48.893%，四角 α 0、0、0、0 |
+| `wen_ning_uneasy` | `sprites/wen_ning_uneasy.png` | done | 1024×1536 | 透明 PNG，α < 16 占 48.658%，四角 α 0、0、0、0 |
+| `wen_ning_smile` | `sprites/wen_ning_smile.png` | done | 1024×1536 | 透明 PNG，α < 16 占 48.751%，四角 α 0、0、0、0 |
+| `bai_yingyue_neutral` | `sprites/bai_yingyue_neutral.png` | done | 1024×1536 | 透明 PNG，α < 16 占 53.515%，四角 α 0、0、0、0 |
+| `bai_yingyue_earnest` | `sprites/bai_yingyue_earnest.png` | done | 1024×1536 | 透明 PNG，α < 16 占 53.212%，四角 α 0、0、0、0 |
+| `bai_yingyue_smile` | `sprites/bai_yingyue_smile.png` | needs_review | 1024×1536 | 浅灰底，两侧各 145 px 均值 RGB(230,227,229)，未达纯色 #e9e6e8，需复核抠图容差 |
+| `cheng_jia_avatar` | `sprites/cheng_jia_avatar.png` | done | 1254×1254 | 暖灰底头像 |
+| `cg_c04_tea_before` | `cg/cg_c04_tea_before.png` | done | 941×1672 | 暗屏中段 y=1014 连续暗区 249 px，约占画宽 26.5%，脸中心约 27% |
+| `cg_c04_tea_after` | `cg/cg_c04_tea_after.png` | done | 941×1672 | 暗屏中段 y=1014 连续暗区 249 px，约占画宽 26.5%，叠图核过桌面道具 |
+| `cg_c05_chocolate` | `cg/cg_c05_chocolate.png` | done | 941×1672 | 盘心约 48%，模具右侧挂耳可能在长屏裁切，六个心形凹槽均在中央 80% 内 |
+| `cg_c05_sofa` | `cg/cg_c05_sofa.png` | done | 941×1672 | 男主未露脸，靠垫贴袖，长屏可能裁到巧克力盒盖左角 |
+| `cg_c05_cushions` | `cg/cg_c05_cushions.png` | done | 941×1672 | 左侧靠垫浅凹，叠图核过边桌、巧克力盒和窗框 |
+| `cg_c07_sakura_photo` | `cg/cg_c07_sakura_photo.png` | done | 941×1672 | 两人自然微笑，红丝带居中，桃音笑时可见两颗小尖牙 |
+| `cg_c07_hand_hold` | `cg/cg_c07_hand_hold.png` | done | 941×1672 | 桃音左手掌向上，红绳在左腕，男主右手搭在上面，双方各五指 |
+| `cg_c08_glow` | `cg/cg_c08_glow.png` | done | 941×1672 | 桌沿手约在画高 55%，窗下无暖气 |
+| `cg_c08_glow_off` | `cg/cg_c08_glow_off.png` | done | 941×1672 | 光翼消散，叠图检查头部、双手和家具无明显位移 |
+| `cg_c08_relief` | `cg/cg_c08_relief.png` | done | 941×1672 | 桃音埋在肩头，男主背向镜头，手搭在肩背交界，桃音左腕被挡住 |
+| `cg_c08_calendar_end` | `cg/cg_c08_calendar_end.png` | done | 941×1672 | 最右下格有铅笔圈和小太阳，其余 34 格空白，碟心约 65%，前缘约 68% 紧邻对白区 |
 
 ### 批次 3：标题主视觉（1 张）
 
@@ -222,3 +222,48 @@
 未在游戏内测试切换，留到程序侧接入时验。
 
 **批次 2 放行。** 按 `docs/08_CODEX_ART_TASK.md` 第 6 节执行，从本分支的最新提交建立 `art/batch-2`。同时遵守 [回修单](reviews/batch-1.md) 的 A 节（每张立绘的透明通道检查方法，实测数值写进备注）和 D 节（手机屏幕宽度、Q 版头身大小、会员画风）。做完后停下汇报，不开始批次 3。
+
+### 批次 2 · 全篇其余部分 · 2026-12-22
+
+从批次 1 复验提交 `af68f21` 建立 `art/batch-2`。共 51 张，逐张使用内置 ImageGen，保留原生 PNG 和[实际提示词](prompts/)。没有用代码改像素或放大。
+
+**完成并自检通过的图（50 张）**
+
+- 背景　`bg_c05_kitchen`、`bg_agency_rest`、`bg_park_may`、`bg_momo_room_dusk`、`bg_agency_spring`、`bg_agency_sunset`、`bg_street_winter`、`bg_street_spring`
+- 桃音冬装　`momo_adult_winter_neutral`、`momo_adult_winter_surprised`、`momo_adult_winter_smile`、`momo_adult_winter_ouch`、`momo_adult_winter_reluctant`
+- 桃音围裙　`momo_adult_apron_focused`、`momo_adult_apron_proud`、`momo_adult_apron_pout`、`momo_adult_apron_smile`、`momo_adult_apron_waiting`
+- 桃音春装　`momo_adult_spring_smile`、`momo_adult_spring_surprised`、`momo_adult_spring_proud`、`momo_adult_spring_shy`、`momo_adult_spring_caring`
+- 桃音夏装　`momo_adult_summer_smile`、`momo_adult_summer_excited`、`momo_adult_summer_proud`、`momo_adult_summer_thinking`、`momo_adult_summer_gentle`、`momo_adult_summer_content`
+- Q 版春装　`momo_phone_spring_neutral`、`momo_phone_spring_smile`、`momo_phone_spring_proud`、`momo_phone_spring_gentle`
+- 会员立绘　`wen_ning_neutral`、`wen_ning_uneasy`、`wen_ning_smile`、`bai_yingyue_neutral`、`bai_yingyue_earnest`
+- 会员头像　`cheng_jia_avatar`
+- 第四、五章 CG　`cg_c04_tea_before`、`cg_c04_tea_after`、`cg_c05_chocolate`、`cg_c05_sofa`、`cg_c05_cushions`
+- 第七、八章 CG　`cg_c07_sakura_photo`、`cg_c07_hand_hold`、`cg_c08_glow`、`cg_c08_glow_off`、`cg_c08_relief`、`cg_c08_calendar_end`
+
+**待复核（1 张）**　`bai_yingyue_smile` 用完 4 次重试。前两稿左下角 α 都为 1，按回修单 A 节改出不透明浅灰底，保留第 4 稿。两侧各取 145 px，RGB 均值为 (230.44, 226.63, 229.37)，各通道标准差约 0.56。目测无光晕或投影，但未达到逐像素纯色 `#e9e6e8`。未抠图，需确认程序侧能否按实测底色容差处理。
+
+**备选**　无。
+
+**实际出图尺寸与背景**
+
+- 背景 8 张、CG 11 张均为 941×1672。
+- 桃音成年 21 张、会员立绘 6 张均为 1024×1536，其中 26 张透明，1 张浅灰底。
+- Q 版春装 4 张为 1254×1254 透明底，程嘉头像 1 张为 1254×1254 暖灰底。
+
+**透明通道实测**　30 张透明立绘四角 α 全为 0。按 α < 16 计，同套各表情与基准图最大偏差为 0.591 个百分点。以下实测比例与上方各组 ID 顺序一致，逐图数值也已写入[状态表](#批次-2全篇其余部分51-张)。
+
+- 桃音冬装　56.258%、55.909%、55.779%、56.075%、56.140%
+- 桃音围裙　58.487%、58.183%、58.021%、58.299%、58.341%
+- 桃音春装　56.382%、56.120%、56.029%、55.956%、55.855%
+- 桃音夏装　58.290%、57.888%、57.700%、58.060%、57.734%、58.024%
+- Q 版春装　72.298%、72.416%、72.038%、72.336%
+- 会员立绘　48.893%、48.658%、48.751%、53.515%、53.212%
+
+**自检与提示词调整**
+
+- 透明立绘已分别在深浅底检查边缘，同套差分叠看了头部、手、衣饰。为保持切换稳定，补充了锁定姿势、发饰方向、裙长和透明边缘的描述。冬装 `ouch` 按第 6.2 节表现烫到时单眼紧闭。Q 版春装保持冬装头身，换鞋后鞋底约高 7 px。温宁和白映月基准图追加 `ref/style_tang_keke.png` 作画风参考。
+- 检查了 5 张背景差分和 3 对 CG 的叠图。暖气在婚介所晚霞图中移走。茶桌固定道具、沙发边桌、光翼前后的双手和桌椅位置目测对齐，发丝、织纹和光影存在细微差异。
+- 为避开对白框，调整了部分 CG 的视角与道具间距。两张热茶图的手机均平放横置，y=1014 处空白暗区连续 249 px，约占画宽 26.5%。樱花合照把桃音放在右侧以保护丝带，笑时可见两颗小尖牙。拥抱图男主的手在肩背交界，桃音左腕被挡住。台历最右下格有一个圈和下方的小太阳，其余 34 格空白。
+- 厨房台面前缘约在画高 59%，热茶图脸中心约 27%，略高于提示词目标。长屏可能裁到巧克力模具挂耳或沙发边盒盖左角。终幕碟心在 65% 左右，碟子前缘约 68%，紧邻对白区。尚未在游戏内实测切换、长屏裁切、手机内容叠加或对白遮挡。
+
+**需要委托方决定的事**　请复核白映月微笑图的浅灰底是否可用，并验收本批。批次 3 未开始。
