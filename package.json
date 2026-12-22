@@ -1,0 +1,21 @@
+{
+  "name": "momo-little-moments",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "assets": "node tools/build-assets.mjs",
+    "story": "node tools/import-story.mjs",
+    "validate:story": "node tools/import-story.mjs --check",
+    "predev": "npm run assets && npm run story",
+    "dev": "vite",
+    "prebuild": "npm run assets && npm run story",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "sharp": "^0.33.5",
+    "typescript": "^5.6.3",
+    "vite": "^5.4.11"
+  }
+}
