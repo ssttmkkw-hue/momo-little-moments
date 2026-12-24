@@ -1,0 +1,8 @@
+node_modules/
+dist/
+# 由 tools/ 从 art/ 和 scripts/ 生成，不入库
+public/assets/
+src/generated/
+.env
+.env.*
+*.local
