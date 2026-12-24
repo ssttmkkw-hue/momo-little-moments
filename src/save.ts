@@ -3,7 +3,7 @@ import type { SaveData, Settings } from './types';
 const KEY = 'momo-little-moments/save/v1';
 
 export const defaultSettings = (): Settings => ({
-  speed: 'medium', autoRate: 1, music: 45, amb: 55, sfx: 50,
+  speed: 'medium', autoRate: 1, music: 45, amb: 55, sfx: 50, mute: false,
   reduceMotion: typeof matchMedia === 'function' && matchMedia('(prefers-reduced-motion: reduce)').matches,
 });
 
@@ -19,8 +19,14 @@ export function loadSave(version: string): SaveData {
   try {
     const raw = localStorage.getItem(KEY);
     if (!raw) return blank(version);
-    const d = JSON.parse(raw) as SaveData;
-    if (d.schemaVersion !== 1) return blank(version);
+    let d: SaveData;
+    try { d = JSON.parse(raw) as SaveData; } catch {
+      // 存档读不出来：原样留一份备份，然后当作新档，之后照常保存
+      localStorage.setItem(KEY + '/broken', raw);
+      console.warn('[存档] 内容损坏，已备份到', KEY + '/broken');
+      return blank(version);
+    }
+    if (!d || d.schemaVersion !== 1) return blank(version);
     return { ...blank(version), ...d, settings: { ...defaultSettings(), ...d.settings } };
   } catch {
     canPersist = false;

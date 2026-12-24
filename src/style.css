@@ -126,11 +126,15 @@ button { cursor: pointer; }
 #title { display: flex; flex-direction: column; justify-content: flex-end; background: #0c0809; transition: opacity .8s ease; }
 #title.out { opacity: 0; pointer-events: none; }
 .title-art { position: absolute; inset: 0; background: center/cover no-repeat; }
-.title-art::after { content: ""; position: absolute; inset: 0; background: linear-gradient(rgba(16, 10, 12, .35), rgba(16, 10, 12, .05) 30%, rgba(16, 10, 12, .55) 62%, rgba(16, 10, 12, .9)); }
-.title-box { position: relative; padding: 0 9% calc(var(--u) * 10 + env(safe-area-inset-bottom, 0px)); text-align: center; }
+.title-art::after { content: ""; position: absolute; inset: 0; background: linear-gradient(rgba(16, 10, 12, .42), rgba(16, 10, 12, 0) 26%, rgba(16, 10, 12, 0) 66%, rgba(16, 10, 12, .62)); }
+.title-head { position: absolute; left: 0; right: 0; top: calc(var(--u) * 13 + env(safe-area-inset-top, 0px)); text-align: center; }
+.title-box { position: relative; padding: 0 9% calc(var(--u) * 7 + env(safe-area-inset-bottom, 0px)); text-align: center; }
 #title h1 { margin: 0; font-family: var(--serif); font-weight: 500; font-size: calc(var(--u) * 9.4); line-height: 1.2; letter-spacing: .06em; text-shadow: 0 2px 18px rgba(0, 0, 0, .55); }
-#title h2 { margin: calc(var(--u) * 3) 0 calc(var(--u) * 8); font-family: var(--serif); font-weight: 400; font-size: calc(var(--u) * 4.4); letter-spacing: .3em; text-indent: .3em; color: var(--rose); }
-nav { display: flex; flex-direction: column; gap: calc(var(--u) * 2.4); align-items: center; }
+#title h2 { margin: calc(var(--u) * 3) 0 0; text-shadow: 0 1px 10px rgba(0, 0, 0, .6); font-family: var(--serif); font-weight: 400; font-size: calc(var(--u) * 4.4); letter-spacing: .3em; text-indent: .3em; color: var(--rose); }
+nav { display: flex; flex-direction: column; gap: calc(var(--u) * 2.2); align-items: center; }
+nav > button { min-height: calc(var(--u) * 11); }
+nav .row { width: 64%; display: flex; gap: calc(var(--u) * 2.2); }
+nav .row button { flex: 1; width: auto; min-height: calc(var(--u) * 9.6); font-size: calc(var(--u) * 3.6); }
 nav button, .panel button, .fin-box button { width: 64%; min-height: calc(var(--u) * 12); border-radius: 99px; border: 1px solid rgba(255, 255, 255, .28); background: rgba(30, 21, 23, .55); backdrop-filter: blur(6px); font-size: calc(var(--u) * 4.1); letter-spacing: .2em; text-indent: .2em; transition: background .2s, border-color .2s; }
 nav button:hover, .panel button:hover, .fin-box button:hover { background: rgba(243, 169, 160, .28); border-color: var(--peach); }
 nav button.primary { background: rgba(243, 169, 160, .92); color: #2b1c1e; border-color: transparent; font-weight: 600; }
@@ -163,5 +167,9 @@ button:focus-visible, select:focus-visible, input:focus-visible { outline: 2px s
 .fin-box { width: 100%; padding: 0 0 calc(var(--u) * 14 + env(safe-area-inset-bottom, 0px)); display: flex; flex-direction: column; gap: calc(var(--u) * 2.6); align-items: center; }
 .fin-box p { margin: 0 0 calc(var(--u) * 4); font-family: var(--serif); font-size: calc(var(--u) * 4.6); letter-spacing: .5em; text-indent: .5em; color: var(--ink-dim); }
 @keyframes fadein { from { opacity: 0; } }
+
+/* 手机横过来时舞台只剩窄窄一条，提示竖屏 */
+#rotate { display: none; position: fixed; inset: 0; z-index: 99; align-items: center; justify-content: center; background: rgba(14, 9, 10, .94); color: #fbf3ee; font-size: 16px; letter-spacing: .2em; }
+@media (orientation: landscape) and (max-height: 500px) { #rotate { display: flex; } }
 
 .reduce * { transition-duration: .01s !important; animation: none !important; }

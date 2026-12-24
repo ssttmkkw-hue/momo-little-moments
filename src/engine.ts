@@ -14,7 +14,7 @@ export function assetUrl(id: string): string {
 export function emptyVis(): Vis {
   return {
     bg: 'black', cg: '', photo: '', photoFlag: '', momoMode: 'none', momoSprite: '',
-    guest: '', prop: '', propLabel: '', amb: '', bgm: '', pov: 'male', locks: 0,
+    guest: '', prop: '', propLabel: '', amb: '', bgm: '', bgmLv: 1, pov: 'male', locks: 0,
   };
 }
 
@@ -29,7 +29,7 @@ export function applyCue(v: Vis, c: Cue): void {
     case 'guest': v.guest = a; break;
     case 'prop': v.prop = a; v.propLabel = String(c[2] ?? ''); break;
     case 'amb': v.amb = a; break;
-    case 'bgm': v.bgm = a; break;
+    case 'bgm': v.bgm = a; v.bgmLv = c[2] != null ? Number(c[2]) / 100 : 1; break;
     case 'pov': v.pov = a as Vis['pov']; break;
     case 'locks': v.locks = Number(c[1]) || 0; break;
   }

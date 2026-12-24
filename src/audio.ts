@@ -1,12 +1,15 @@
 // 全部声音由 Web Audio 现场合成：没有音频文件，也不联网。
-// 环境声是几层滤波噪声；音乐是一段八音盒主题和一段轻钢琴琶音；音效是很短的合成提示音。
-// 这些都是开发版占位，正式配乐到位后只需替换这一层。
+// 环境声是几层滤波噪声；音乐是 music.ts 里的小乐队；音效是很短的合成提示音。
+import { makePlayer, hasTrack } from './music';
 import type { Settings } from './types';
 
 let ctx: AudioContext | null = null;
-let gMusic: GainNode, gAmb: GainNode, gSfx: GainNode;
+let gMaster: GainNode, gMusic: GainNode, gAmb: GainNode, gSfx: GainNode, musicIn: GainNode;
 let noiseBuf: AudioBuffer;
-let vol: Settings = { speed: 'medium', autoRate: 1, music: 45, amb: 55, sfx: 50, reduceMotion: false };
+// 音乐滑块拉满时的增益。离线渲染量出来各曲平均 -22 到 -27 dBFS、峰值不超过 -4 dBFS，
+// 默认滑块 45 时落在 -26 到 -32 dBFS 左右，比说话声低一截。没有人实际听过，听着不对就改这里。
+const MUSIC_GAIN = 1.4;
+let vol: Settings = { speed: 'medium', autoRate: 1, music: 45, amb: 55, sfx: 50, mute: false, reduceMotion: false };
 
 export function initAudio(s: Settings): void {
   vol = s;
@@ -15,23 +18,29 @@ export function initAudio(s: Settings): void {
   if (!AC) return;
   ctx = new AC();
   (window as any).__momoAudio = ctx;
-  const master = ctx.createGain(); master.gain.value = 0.9; master.connect(ctx.destination);
+  const master = gMaster = ctx.createGain(); master.gain.value = s.mute ? 0 : 0.9; master.connect(ctx.destination);
   gMusic = ctx.createGain(); gAmb = ctx.createGain(); gSfx = ctx.createGain();
   [gMusic, gAmb, gSfx].forEach((g) => g.connect(master));
+  // 音乐先过一道轻压缩，几件乐器同时响的时候不会忽然冒出来
+  musicIn = ctx.createGain();
+  const comp = ctx.createDynamicsCompressor();
+  comp.threshold.value = -20; comp.knee.value = 12; comp.ratio.value = 3; comp.attack.value = 0.012; comp.release.value = 0.22;
+  musicIn.connect(comp); comp.connect(gMusic);
   // 两秒白噪声，循环使用
   noiseBuf = ctx.createBuffer(1, ctx.sampleRate * 2, ctx.sampleRate);
   const d = noiseBuf.getChannelData(0);
   for (let i = 0; i < d.length; i++) d[i] = Math.random() * 2 - 1;
   applyVolumes(s);
   if (wantAmb) setAmb(wantAmb, true);
-  if (wantBgm) setBgm(wantBgm, true);
+  if (wantBgm) setBgm(wantBgm, wantLv, true);
 }
 
 export function applyVolumes(s: Settings): void {
   vol = s;
   if (!ctx) return;
   const t = ctx.currentTime;
-  gMusic.gain.setTargetAtTime((s.music / 100) * 0.5, t, 0.1);
+  gMaster.gain.setTargetAtTime(s.mute ? 0 : 0.9, t, 0.05);
+  gMusic.gain.setTargetAtTime((s.music / 100) * MUSIC_GAIN, t, 0.1);
   gAmb.gain.setTargetAtTime((s.amb / 100) * 0.9, t, 0.1);
   gSfx.gain.setTargetAtTime((s.sfx / 100) * 0.6, t, 0.1);
 }
@@ -125,83 +134,41 @@ function bird(dst: AudioNode): void {
 }
 
 // ---------- 音乐 ----------
-const N: Record<string, number> = { C: -9, D: -7, E: -5, F: -4, G: -2, A: 0, B: 2 };
-function hz(note: string): number {
-  // 例如 'A4'、'Bb4'
-  const m = /^([A-G])(b|#)?(\d)$/.exec(note)!;
-  const semi = N[m[1]] + (m[2] === 'b' ? -1 : m[2] === '#' ? 1 : 0) + (Number(m[3]) - 4) * 12;
-  return 440 * Math.pow(2, semi / 12);
-}
-// 桃音主题：F 大调，八小节。每项 [音名, 拍数]
-const THEME: [string, number][][] = [
-  [['A4', 1], ['C5', 1], ['F5', 1.5], ['E5', 0.5]],
-  [['D5', 1], ['C5', 1], ['A4', 2]],
-  [['Bb4', 1], ['D5', 1], ['C5', 1.5], ['A4', 0.5]],
-  [['G4', 1], ['A4', 1], ['C5', 2]],
-  [['A4', 1], ['C5', 1], ['F5', 1.5], ['G5', 0.5]],
-  [['A5', 1], ['G5', 1], ['F5', 2]],
-  [['Bb4', 1], ['D5', 1], ['G5', 1], ['E5', 1]],
-  [['F5', 4]],
-];
-const THEME_BASS = ['F3', 'D3', 'Bb2', 'C3', 'F3', 'D3', 'Bb2', 'F3'];
-const THEME_FIFTH = ['C4', 'A3', 'F3', 'G3', 'C4', 'A3', 'F3', 'C4'];
-
-function box(dst: AudioNode, f: number, t: number, dur: number, g: number): void {
-  // 八音盒音色：基音加一个很弱的高八度泛音，指数衰减
-  ping(dst, f, t, dur, g, 'sine');
-  ping(dst, f * 2, t, dur * 0.5, g * 0.22, 'sine');
-  ping(dst, f * 3.01, t, dur * 0.25, g * 0.06, 'sine');
-}
-
+// 曲目和合成器在 music.ts。这里只管换曲、淡入淡出和按时把音符排进去。
+type Playing = { name: string; p: ReturnType<typeof makePlayer>; lv: GainNode; step: number; nextT: number };
 let wantBgm = '';
-let bgmStop: (() => void) | null = null;
+let wantLv = 1;
+let cur: Playing | null = null;
+let schedTimer = 0;
 
-export function setBgm(name: string, force = false): void {
-  if (name === wantBgm && !force) return;
-  wantBgm = name;
-  if (!ctx) return;
-  if (bgmStop) { bgmStop(); bgmStop = null; }
-  if (!name) return;
-  const out = ctx.createGain(); out.gain.value = 1; out.connect(gMusic);
-  let alive = true; let timer = 0;
-  bgmStop = () => {
-    alive = false; clearTimeout(timer);
-    out.gain.setTargetAtTime(0, ctx!.currentTime, 0.5);
-    setTimeout(() => out.disconnect(), 3000);
-  };
-  const t0 = ctx.currentTime + 0.25;
-  if (name === 'theme' || name === 'theme4') {
-    const beat = 60 / 80; const bars = name === 'theme4' ? 4 : 8; const passes = name === 'theme4' ? 1 : 2;
-    for (let p = 0; p < passes; p++) {
-      for (let b = 0; b < bars; b++) {
-        let t = t0 + (p * bars + b) * 4 * beat;
-        box(out, hz(THEME_BASS[b]), t, 3.2, 0.05);
-        box(out, hz(THEME_FIFTH[b]), t + 2 * beat, 2.2, 0.03);
-        for (const [n, len] of THEME[b]) {
-          box(out, hz(n), t, 1.6 + len * 0.5, 0.11);
-          if (p === 1) box(out, hz(n) * 2, t + 0.02, 1.2, 0.03);
-          t += len * beat;
-        }
-      }
-    }
-  } else if (name === 'piano') {
-    // 轻钢琴：C–Am–F–G 的分解和弦，循环
-    const beat = 60 / 92; const chords = [['C3', 'G3', 'E4', 'G4'], ['A2', 'E3', 'C4', 'E4'], ['F2', 'C3', 'A3', 'C4'], ['G2', 'D3', 'B3', 'D4']];
-    const order = [0, 1, 2, 3, 2, 1, 2, 1];
-    let bar = 0;
-    const sched = () => {
-      if (!alive || !ctx) return;
-      const tb = Math.max(ctx.currentTime + 0.05, t0 + bar * 4 * beat);
-      const ch = chords[bar % 4];
-      order.forEach((k, i) => {
-        const t = tb + i * 0.5 * beat;
-        ping(out, hz(ch[k]), t, 1.5, i === 0 ? 0.075 : 0.045, 'triangle');
-      });
-      bar++;
-      timer = window.setTimeout(sched, Math.max(50, (t0 + bar * 4 * beat - ctx.currentTime - 0.3) * 1000));
-    };
-    sched();
+function sched(): void {
+  if (!ctx || !cur || ctx.state !== 'running') return;
+  const now = ctx.currentTime;
+  if (cur.nextT < now - 0.05) cur.nextT = now + 0.05; // 计时器被浏览器拖慢之后不补放漏掉的音
+  while (cur.nextT < now + 0.4) {
+    if (cur.p.once && cur.step >= cur.p.total) return; // 只放一遍的曲子到头就停
+    cur.p.play(cur.step, cur.nextT);
+    cur.step++; cur.nextT += cur.p.s16;
   }
+}
+
+export function setBgm(name: string, lv = 1, force = false): void {
+  if (name === wantBgm && lv === wantLv && !force) return;
+  const same = name === wantBgm && !force;
+  wantBgm = name; wantLv = lv;
+  if (!ctx) return;
+  const now = ctx.currentTime;
+  if (same && cur) { cur.lv.gain.setTargetAtTime(lv, now, 0.6); return; } // 同一首只调音量，不重头放
+  const was = !!cur;
+  if (cur) { const old = cur; cur = null; old.p.fadeOut(now, 1.4); setTimeout(() => old.lv.disconnect(), 6000); }
+  if (!name || !hasTrack(name)) return;
+  const g = ctx.createGain(); g.gain.value = lv; g.connect(musicIn);
+  const p = makePlayer(ctx, g, name);
+  const t0 = now + (was ? 1.0 : 0.3); // 先让上一首退下去再进，不叠在一起
+  p.fadeIn(t0 - 0.02, 0.7);
+  cur = { name, p, lv: g, step: 0, nextT: t0 };
+  if (!schedTimer) schedTimer = window.setInterval(sched, 90);
+  sched();
 }
 
 // ---------- 音效 ----------
@@ -226,6 +193,9 @@ export function sfx(name: string): void {
     case 'glowout': [1318.5, 1046.5, 783.99, 659.25].forEach((f, i) => ping(gSfx, f, t + i * 0.18, 2.0, 0.045)); break;
   }
 }
+
+/** 测试用：现在想放什么、实际在放什么。 */
+export const audioState = () => ({ ctx: ctx ? ctx.state : 'none', amb: wantAmb, bgm: wantBgm, lv: wantLv, playing: cur ? cur.name : '', step: cur ? cur.step : 0, ended: !!cur && cur.p.once && cur.step >= cur.p.total });
 
 export function suspendAudio(on: boolean): void {
   if (!ctx) return;

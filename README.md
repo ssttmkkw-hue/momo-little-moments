@@ -8,8 +8,8 @@
 
 - [V0.02 完整剧本（开发唯一正文）](scripts/桃音_生活点滴_完整剧本_V0.02.md)
 - [V0.01 初稿（历史留存）](scripts/桃音_生活点滴_完整剧本_V0.01.md)
-- 美术 83 张已验收并入库（[`art/`](art/README.md)），只差标题主视觉一张。
-- **游戏开发版 V0.1 已可从头读到尾**：八章全部正文、背景、立绘表情、CG、存档、回看、章节选择。还没做的事列在 [NEXT_STEPS.md](NEXT_STEPS.md)。
+- 美术 84 张已全部验收并入库（[`art/`](art/README.md)）。
+- **游戏开发版 V0.2 已可从头读到尾**：八章全部正文、背景、立绘表情、CG、按场景编排的合成配乐、存档、回看、章节选择。还没做的事列在 [NEXT_STEPS.md](NEXT_STEPS.md)。
 
 ## 运行游戏
 
@@ -30,7 +30,7 @@ npm run dev
 
 改剧情文字改 `scripts/` 里的 V0.02 剧本；改"哪一句配什么画面和声音"改 [`story/direction.mjs`](story/direction.mjs)。两者改完重新运行即可，不用碰程序。
 
-程序结构：`tools/` 是两个生成脚本，`src/engine.ts` 负责状态与存档恢复，`src/stage.ts` 负责画面，`src/audio.ts` 负责声音，`src/main.ts` 是阅读流程和菜单。运行时不联网、不调用任何 AI。
+程序结构：`tools/` 是两个生成脚本，`src/engine.ts` 负责状态与存档恢复，`src/stage.ts` 负责画面，`src/audio.ts` 负责声音，`src/music.ts` 是配乐的谱子和合成器，`src/main.ts` 是阅读流程和菜单。运行时不联网、不调用任何 AI。
 
 ## 交给开发 AI
 

@@ -100,6 +100,7 @@ function assignIds(ch) {
 }
 
 // ---------- 2. 合并演出 ----------
+const BGMS = ['theme', 'sparse', 'release', 'full', 'work', 'everyday', 'spring'];
 function normCue(str, assets, where) {
   const [k, a, ...rest] = str.trim().split(/\s+/);
   const need = (id) => { if (!assets[id]) errors.push(`${where}：素材不存在 ${id}`); return id; };
@@ -111,7 +112,12 @@ function normCue(str, assets, where) {
     case 'momo': return a === 'off' ? ['momo', 'none', ''] : ['momo', 'adult', need('momo_adult_' + a)];
     case 'guest': return ['guest', a === 'off' ? '' : need(a)];
     case 'prop': return ['prop', a === 'off' ? '' : need(a), rest.join(' ')];
-    case 'amb': case 'bgm': return [k, a === 'off' ? '' : a];
+    case 'amb': return [k, a === 'off' ? '' : a];
+    case 'bgm': {
+      // bgm <曲名> [音量 0–100]。曲名要和 src/music.ts 里的一致
+      if (a !== 'off' && !BGMS.includes(a)) errors.push(`${where}：没有这段音乐 ${a}`);
+      return a === 'off' ? ['bgm', ''] : rest[0] ? ['bgm', a, +rest[0]] : ['bgm', a];
+    }
     case 'sfx': return ['sfx', a];
     case 'pov': return ['pov', a];
     case 'locks': return ['locks', a === 'off' ? 0 : +a];

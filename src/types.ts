@@ -37,6 +37,7 @@ export interface Vis {
   propLabel: string;
   amb: string;
   bgm: string;
+  bgmLv: number;      // 这段音乐的相对音量，1 为正常
   pov: 'male' | 'momo' | 'member';
   locks: number;
 }
@@ -47,6 +48,7 @@ export interface Settings {
   music: number;
   amb: number;
   sfx: number;
+  mute: boolean;
   reduceMotion: boolean;
 }
 

@@ -1,7 +1,8 @@
 import './style.css';
 import { story, assets, assetUrl, visAt, sfxOf, preload, preloadChapter } from './engine';
 import { layout, render } from './stage';
-import { initAudio, applyVolumes, sfx, suspendAudio } from './audio';
+import { initAudio, applyVolumes, sfx, suspendAudio, audioState } from './audio';
+import { renderTrack, trackNames } from './music';
 import { loadSave, writeSave, probeStorage, canPersist } from './save';
 import type { Beat, Pos } from './types';
 
@@ -17,7 +18,7 @@ const textEl = textbox.querySelector('.text') as HTMLElement;
 const captionEl = $('#caption'), cardEl = $('#card'), noteEl = $('#note'), endEl = $('#endcard');
 const titleEl = $('#title');
 
-const TITLE_ART = 'bg_momo_room_dusk'; // 标题主视觉还没画，先用住处的初夏傍晚（候选）
+const TITLE_ART = 'art_title_main';
 const CHAR_MS = { slow: 48, medium: 30, fast: 16, instant: 0 } as const;
 
 probeStorage();
@@ -269,6 +270,7 @@ function syncSettingsUI(): void {
   ($('#set-music') as HTMLInputElement).value = String(s.music);
   ($('#set-amb') as HTMLInputElement).value = String(s.amb);
   ($('#set-sfx') as HTMLInputElement).value = String(s.sfx);
+  ($('#set-mute') as HTMLInputElement).checked = s.mute;
   ($('#set-motion') as HTMLInputElement).checked = s.reduceMotion;
   document.documentElement.classList.toggle('reduce', s.reduceMotion);
 }
@@ -279,6 +281,7 @@ $('#settings').addEventListener('input', () => {
   s.music = Number(($('#set-music') as HTMLInputElement).value);
   s.amb = Number(($('#set-amb') as HTMLInputElement).value);
   s.sfx = Number(($('#set-sfx') as HTMLInputElement).value);
+  s.mute = ($('#set-mute') as HTMLInputElement).checked;
   s.reduceMotion = ($('#set-motion') as HTMLInputElement).checked;
   document.documentElement.classList.toggle('reduce', s.reduceMotion);
   applyVolumes(s); writeSave(save);
@@ -347,6 +350,7 @@ void preload(TITLE_ART).then(() => preloadChapter(story.chapters[save.cur ? save
     begin(ch, typeof at === 'number' ? at : findIdx(ch, at));
   },
   find: (chId: string, prefix: string) => story.chapters.find((c) => c.id === chId)!.beats.findIndex((b) => (b.text || '').startsWith(prefix)),
+  renderTrack, trackNames, audio: audioState,
   checkAssets: async () => {
     const bad: string[] = [];
     for (const id of Object.keys(assets)) { const r = await fetch(assetUrl(id), { method: 'HEAD' }); if (!r.ok) bad.push(id); }

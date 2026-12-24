@@ -130,5 +130,5 @@ export function render(v: Vis): void {
   (textbox.querySelector('.pov') as HTMLElement).textContent = v.pov === 'momo' ? '桃音视角' : v.pov === 'member' ? '会员视角' : '';
 
   setAmb(v.amb);
-  setBgm(v.bgm);
+  setBgm(v.bgm, v.bgmLv);
 }

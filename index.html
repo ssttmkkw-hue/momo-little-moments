@@ -39,15 +39,19 @@
 
     <section class="overlay" id="title">
       <div class="title-art"></div>
-      <div class="title-box">
+      <header class="title-head">
         <h1>Momo<br>Little Moments</h1>
         <h2>桃音 · 生活中的点滴</h2>
+      </header>
+      <div class="title-box">
         <nav>
           <button data-act="continue" hidden>继续</button>
           <button data-act="latest" hidden>回到最新进度</button>
           <button data-act="start">从头开始</button>
-          <button data-act="chapters">章节</button>
-          <button data-act="settings">设置</button>
+          <div class="row">
+            <button data-act="chapters">章节</button>
+            <button data-act="settings">设置</button>
+          </div>
         </nav>
         <p class="hint" id="savehint" hidden>这个浏览器无法保存进度，关闭页面后要从章节重新进入。</p>
       </div>
@@ -81,6 +85,7 @@
         <label>音乐<input type="range" id="set-music" min="0" max="100"></label>
         <label>环境声<input type="range" id="set-amb" min="0" max="100"></label>
         <label>音效<input type="range" id="set-sfx" min="0" max="100"></label>
+        <label class="row"><input type="checkbox" id="set-mute">全部静音</label>
         <label class="row"><input type="checkbox" id="set-motion">减少动态效果</label>
         <button data-act="close">返回</button>
       </div>
@@ -112,5 +117,6 @@
   </div>
 </div>
 <script type="module" src="/src/main.ts"></script>
+  <div id="rotate" aria-hidden="true"><p>请把手机竖过来读</p></div>
 </body>
 </html>
