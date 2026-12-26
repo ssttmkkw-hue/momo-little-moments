@@ -1,0 +1,9 @@
+Original premium anime visual-novel illustration for a quiet contemporary slice-of-life story about two adults in ordinary working life. Refined thin softly colored linework, soft painterly cel shading with gentle gradients, low-to-medium saturation palette of peach, misty apricot, ivory, warm wood, winter blue and tea brown, natural light decided by the scene, believable everyday objects and materials. Restrained, calm, lived-in mood. No sparkles, no floating hearts, no glow filter, no lens flare. No text, letters, numbers, logos, watermark, signature, border or UI.
+Knee-up standing character sprite. Standing naturally upright, facing the viewer with a very slight three-quarter turn, shoulders relaxed, both hands visible and resting naturally, eye-level camera. No leaning forward, no pointing, no hands on hips, no wink. Vertical 2:3 canvas, the complete hair silhouette inside the frame with a small margin above the head, body cropped at the knees, character centered. Transparent background; if transparency is unavailable use a perfectly flat even pale grey (#e9e6e8) backdrop with no gradient, vignette, glow or cast shadow. Single character only.
+References for finish and proportion only. New original Chinese woman aged 34, early shift baker visiting an agency, mature oval face, dark almond eyes, straight brows, swept back black hair tied in a neat low bun visible on viewer right. Pale blue cotton work shirt, rolled sleeves, charcoal trousers, simple olive canvas shoulder tote. Attentive neutral closed mouth. No jewelry.
+
+参考图：art/ref/style_tang_keke.png、art/sprites/lin_shu_neutral.png
+工具：image_gen.imagegen
+日期：2026-12-26 JST
+重试：0
+背景：透明

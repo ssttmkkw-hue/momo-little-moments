@@ -1,0 +1,9 @@
+Original premium anime visual-novel illustration for a quiet contemporary slice-of-life story about two adults in ordinary working life. Refined thin softly colored linework, soft painterly cel shading with gentle gradients, low-to-medium saturation palette of peach, misty apricot, ivory, warm wood, winter blue and tea brown, natural light decided by the scene, believable everyday objects and materials. Restrained, calm, lived-in mood. No sparkles, no floating hearts, no glow filter, no lens flare. No text, letters, numbers, logos, watermark, signature, border or UI.
+Lighting and season edit of the reference background. Keep the camera, perspective, architecture, furniture and every object in exactly the same position and shape. Change only the time of day, weather, season and lighting as described below. No people.
+Native vertical portrait 9:16 mobile visual novel background. Warm golden late May sunset streaming through green trees, amber lamp. Full bleed, identical framing.
+
+参考图：art/sequel/batch-s2/bg/bg_s2_desk.png
+工具：image_gen.imagegen
+日期：2026-12-26 JST
+重试：2
+背景：不透明

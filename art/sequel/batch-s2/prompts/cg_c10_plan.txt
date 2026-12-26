@@ -1,0 +1,9 @@
+Original premium anime visual-novel illustration for a quiet contemporary slice-of-life story about two adults in ordinary working life. Refined thin softly colored linework, soft painterly cel shading with gentle gradients, low-to-medium saturation palette of peach, misty apricot, ivory, warm wood, winter blue and tea brown, natural light decided by the scene, believable everyday objects and materials. Restrained, calm, lived-in mood. No sparkles, no floating hearts, no glow filter, no lens flare. No text, letters, numbers, logos, watermark, signature, border or UI.
+Key-event illustration in native vertical portrait 9:16, one coherent authored shot, full bleed. Keep the important faces, hands and objects within y=10-66% and within the central 80% of the width; the bottom 32% sits behind a dialogue box and may only hold table surface, floor or other continuation. Preserve the exact identity of every supplied character reference and the layout of every supplied location reference. Natural adult anatomy, anatomically correct hands with five fingers, modest everyday clothing, no erotic framing. Any phone shown has a blank dark screen facing the camera.
+Overhead close up of the new oak desktop only. Afternoon leaf shadows. At center a small loose sheet with a rough graphite floor plan of two adjoining rectangular rooms opening onto one corridor, door arcs, no labels. A pencil resting diagonally points to tiny hatched vent on shared wall by window. Beside it one slim ivory cable conduit sealed in clear plastic. No humans. 1080x1920.
+
+参考图：art/sequel/batch-s2/bg/bg_s2_desk.png
+工具：image_gen.imagegen
+日期：2026-12-26 JST
+重试：0
+背景：不透明

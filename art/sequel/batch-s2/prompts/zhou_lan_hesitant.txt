@@ -1,0 +1,9 @@
+Original premium anime visual-novel illustration for a quiet contemporary slice-of-life story about two adults in ordinary working life. Refined thin softly colored linework, soft painterly cel shading with gentle gradients, low-to-medium saturation palette of peach, misty apricot, ivory, warm wood, winter blue and tea brown, natural light decided by the scene, believable everyday objects and materials. Restrained, calm, lived-in mood. No sparkles, no floating hearts, no glow filter, no lens flare. No text, letters, numbers, logos, watermark, signature, border or UI.
+Expression edit of the approved sprite. Reference image 1 is the exact sprite to edit. Keep the canvas size, framing, character size and position, head position, outfit, colors, line weight, lighting and background exactly identical. Change only the facial expression and, where stated, a minimal shoulder or hand adjustment, so that swapping the two images in a scene reads as the same person changing expression. Do not change the hairstyle, the hair ornaments or their side.
+Expression: brows drawn upwards in the middle, eyes glance sideways and down, lips slightly parted midway through a hesitant question.
+
+参考图：art/sequel/batch-s2/sprites/zhou_lan_neutral.png
+工具：image_gen.imagegen
+日期：2026-12-26 JST
+重试：0
+背景：透明
