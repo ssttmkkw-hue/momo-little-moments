@@ -64,3 +64,16 @@
 |[cg_c12_bag](batch-s4/cg/cg_c12_bag.png)|941×1672 RGB PNG|done|单纸，包与夹子约在画高 28% 至 57%，底线断开|
 
 内置 ImageGen，沿用 STYLE 和各类型块。夏装 smile 作编辑底图，唐可可仅参考线质。面馆首稿沿用冬景出现积雪，改用 S2 新桌参考并指定五月绿叶后重试一次。其余首稿。逐张目检无多余人物、文字、水印、界面或黑边。未做像素叠图和实机裁切。四张待验收，needs_review 无。
+
+### 续篇批次 5 · 2026-12-27
+
+[第十三章](../../sequel/scripts/13.md)复用工作装 neutral、listening、smile，周岚 neutral、amused，S2 新桌日暮与走廊、S3 洽谈间。[逐图提示词](batch-s5/prompts/)记录首稿输入和每次编辑。
+
+|ID|原生像素与格式|状态|目检|
+|---|---|---|---|
+|[momo_adult_summer_serious](batch-s5/sprites/momo_adult_summer_serious.png)|1024×1536 RGBA PNG|done|眉心轻收、平唇，双眼睁开|
+|[momo_adult_summer_relaxed](batch-s5/sprites/momo_adult_summer_relaxed.png)|1024×1536 RGBA PNG|done|眉眼舒展，闭口浅笑，两手自然垂下|
+|[bg_s5_hall](batch-s5/bg/bg_s5_hall.png)|941×1672 RGB PNG|done|近门下暗色密封条，窗外绿叶，两门与顶灯位置目测相符|
+|[cg_c13_window](batch-s5/cg/cg_c13_window.png)|941×1672 RGB PNG|done|画纸约在画高 27% 至 55%，包底闭合，保留画中夹子，右下角翘起|
+
+内置 ImageGen。两张透明立绘以夏装 smile 编辑，唐可可仅供线质。短发、粉挑染、心形呆毛、玫瑰眼、发夹红带与腕绳同侧，头位衣摆目测一致。走廊首稿高度 1671，重试出现冬景，再改回六月。CG 首稿高度 1603，重试一次。逐图未见文字、水印、界面、黑边或多余人物。复看 S1 至 S4 关键 CG，未发现新增 needs_review 项。未实机或像素叠图验证，均待验收。

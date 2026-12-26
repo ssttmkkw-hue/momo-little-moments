@@ -1,0 +1,17 @@
+# bg_s5_hall
+2026-12-27 JST · 内置 ImageGen · RGB PNG · done · 重试 2 次
+首稿输入 art/sequel/batch-s2/bg/bg_s2_hall.png、art/bg/bg_agency_day.png
+
+Original premium anime visual-novel illustration for a quiet contemporary slice-of-life story about two adults in ordinary working life. Refined thin softly colored linework, soft painterly cel shading with gentle gradients, low-to-medium saturation palette of peach, misty apricot, ivory, warm wood, winter blue and tea brown, natural light decided by the scene, believable everyday objects and materials. Restrained, calm, lived-in mood. No sparkles, no floating hearts, no glow filter, no lens flare. No text, letters, numbers, logos, watermark, signature, border or UI.
+Lighting and season edit of the reference background. Keep the camera, perspective, architecture, furniture and every object in exactly the same position and shape. Change only the time of day, weather, season and lighting as described below. No people.
+Reference 2 for rendering quality only. Native portrait 9:16 941x1672. Late June early afternoon. IMPORTANT replace the bright slit under the nearest door with a continuous dark brown rubber sweep flush against floor. Absolutely no light under the door. Diffuse daylight.
+
+重试，输入上一稿
+Exact native aspect ratio 9:16 portrait mandatory. Render at maximum resolution 1024x1820 or 941x1672 minimum. Keep composition identical to first input, extend vertically if necessary. Empty agency hallway, no light under door, dark seal.
+Original premium anime visual-novel illustration for a quiet contemporary slice-of-life story about two adults in ordinary working life. Refined thin softly colored linework, soft painterly cel shading with gentle gradients, low-to-medium saturation palette of peach, misty apricot, ivory, warm wood, winter blue and tea brown, natural light decided by the scene, believable everyday objects and materials. Restrained, calm, lived-in mood. No sparkles, no floating hearts, no glow filter, no lens flare. No text, letters, numbers, logos, watermark, signature, border or UI.
+Lighting and season edit of the reference background. Keep the camera, perspective, architecture, furniture and every object in exactly the same position and shape. Change only the time of day, weather, season and lighting as described below. No people.
+
+重试，输入上一稿
+Exact native aspect ratio 9:16 portrait mandatory. Render at maximum resolution 1024x1820 or 941x1672 minimum. Keep composition identical to first input, extend vertically if necessary. Summer June bright green leafy trees through window, no winter, no snow. Warm daylight. Empty agency hallway, no light under door, dark seal.
+Original premium anime visual-novel illustration for a quiet contemporary slice-of-life story about two adults in ordinary working life. Refined thin softly colored linework, soft painterly cel shading with gentle gradients, low-to-medium saturation palette of peach, misty apricot, ivory, warm wood, winter blue and tea brown, natural light decided by the scene, believable everyday objects and materials. Restrained, calm, lived-in mood. No sparkles, no floating hearts, no glow filter, no lens flare. No text, letters, numbers, logos, watermark, signature, border or UI.
+Lighting and season edit of the reference background. Keep the camera, perspective, architecture, furniture and every object in exactly the same position and shape. Change only the time of day, weather, season and lighting as described below. No people.
