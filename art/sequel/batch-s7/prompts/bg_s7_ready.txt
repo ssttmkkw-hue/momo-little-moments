@@ -1,0 +1,5 @@
+Original premium anime visual-novel illustration for a quiet contemporary slice-of-life story about two adults in ordinary working life. Refined thin softly colored linework, soft painterly cel shading with gentle gradients, low-to-medium saturation palette of peach, misty apricot, ivory, warm wood, winter blue and tea brown, natural light decided by the scene, believable everyday objects and materials. Restrained, calm, lived-in mood. No sparkles, no floating hearts, no glow filter, no lens flare. No text, letters, numbers, logos, watermark, signature, border or UI.
+Lighting and season edit of the reference background. Keep the camera, perspective, architecture, furniture and every object in exactly the same position and shape. Change only the time of day, weather, season and lighting as described below. No people.
+Vertical 9:16 941x1672 minimum maximum native resolution. KEEP JULY SUMMER SUNNY GREEN LEAVES outside exactly as input, no winter. Only change furniture placement: take two chairs from stack to face each other left and right of table. Two remain stacked. No people.
+输入 art/sequel/batch-s7/bg/bg_s7_room.png
+ImageGen 2026-12-27 JST 重试 0 不透明 PNG
