@@ -77,3 +77,17 @@
 |[cg_c13_window](batch-s5/cg/cg_c13_window.png)|941×1672 RGB PNG|done|画纸约在画高 27% 至 55%，包底闭合，保留画中夹子，右下角翘起|
 
 内置 ImageGen。两张透明立绘以夏装 smile 编辑，唐可可仅供线质。短发、粉挑染、心形呆毛、玫瑰眼、发夹红带与腕绳同侧，头位衣摆目测一致。走廊首稿高度 1671，重试出现冬景，再改回六月。CG 首稿高度 1603，重试一次。逐图未见文字、水印、界面、黑边或多余人物。复看 S1 至 S4 关键 CG，未发现新增 needs_review 项。未实机或像素叠图验证，均待验收。
+
+### 续篇批次 6 · 2026-12-27
+
+[第十四章](../../sequel/scripts/14.md)复用夏装 smile、S1 sheepish、S5 relaxed。[逐图提示词](batch-s6/prompts/)含输入路径。均为内置 ImageGen 首稿，待验收。
+
+|ID|原生像素与格式|状态|目检|
+|---|---|---|---|
+|[momo_adult_summer_study](batch-s6/sprites/momo_adult_summer_study.png)|1024×1536 RGBA PNG|done|视线向下，闭唇。短发粉挑染、心形呆毛、金心红结、腕绳及衣摆与母图同位|
+|[bg_s6_shop](batch-s6/bg/bg_s6_shop.png)|941×1672 RGB PNG|done|蓝棚、七只空钩、收拢的长伞|
+|[bg_s6_shop_rain](batch-s6/bg/bg_s6_shop_rain.png)|941×1672 RGB PNG|done|同机位，台灯亮，石路积水，钩数一致|
+|[bg_s6_stop](batch-s6/bg/bg_s6_stop.png)|941×1672 RGB PNG|done|左侧排练室，右侧空白站牌，湿地返光|
+|[cg_c14_shoes](batch-s6/cg/cg_c14_shoes.png)|941×1672 RGB PNG|done|深蓝伞下实鞋一双，三组铅笔站姿，鞋底约在画高 60% 以内|
+
+夏装 smile 作编辑底图，唐可可仅参考线质。外景参考本篇婚介所日景质感。CG 输入男主半身参考及 S4 习作，棕色系带鞋为本章新设。逐张目检未见文字、水印、界面、黑边或额外人物。needs_review 无。未实机验证或像素叠图。
