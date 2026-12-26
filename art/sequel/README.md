@@ -51,3 +51,16 @@
 |[cg_c11_freight](batch-s3/cg/cg_c11_freight.png)|941×1672 RGB PNG|done|末车蓝色线盘可辨，照片和折纸约在画高 31% 至 61%|
 
 内置生图，沿用 STYLE 与对应类型块。周岚以 S2 基准编辑，唐可可仅参考线质。二楼以本篇婚介所日景定质感，关窗后入画。CG 以二楼图定桌面，首稿纸角过低，拉远重试一次。其余首稿。逐张开图未见文字、界面、水印、黑边或多余人物。复看 S1 陶铃、S2 平面图，未见需回修项。未做像素叠图或实机验证，三张待验收。
+
+### 续篇批次 4 · 2026-12-27
+
+[第十二章](../../sequel/scripts/12.md)复用工作装 listening、夏装 smile / sheepish 和 S2 新桌日暮。输入、实际提示词和重试见[逐图记录](batch-s4/prompts/)。
+
+|ID|原生像素与格式|状态|目检|
+|---|---|---|---|
+|[momo_adult_summer_suppress](batch-s4/sprites/momo_adult_summer_suppress.png)|1024×1536 RGBA PNG|done|抿嘴弯眼，杏金短发、粉挑染、心形呆毛、左侧发饰、左腕红绳齐全，手位与夏装母图目测相符|
+|[bg_s4_class](batch-s4/bg/bg_s4_class.png)|941×1672 RGB PNG|done|左窗夜色，双凳、画板、画架，桌上无壶|
+|[bg_s4_noodles](batch-s4/bg/bg_s4_noodles.png)|941×1672 RGB PNG|done|窗外绿叶，空椅居中，醋瓶紧邻筷筒|
+|[cg_c12_bag](batch-s4/cg/cg_c12_bag.png)|941×1672 RGB PNG|done|单纸，包与夹子约在画高 28% 至 57%，底线断开|
+
+内置 ImageGen，沿用 STYLE 和各类型块。夏装 smile 作编辑底图，唐可可仅参考线质。面馆首稿沿用冬景出现积雪，改用 S2 新桌参考并指定五月绿叶后重试一次。其余首稿。逐张目检无多余人物、文字、水印、界面或黑边。未做像素叠图和实机裁切。四张待验收，needs_review 无。
