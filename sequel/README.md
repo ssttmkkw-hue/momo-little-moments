@@ -9,7 +9,7 @@
 |九|[中间那一只](scripts/09.md) · [事件与对白](scripts/09-notes.md)|正文初稿|
 |十|[门关上以后](scripts/10.md) · [事件与对白](scripts/10-notes.md) · [细纲](scripts/10-scenes.md)|正文初稿|
 |十一|[这句像谁说的](scripts/11.md) · [事件与对白](scripts/11-notes.md) · [细纲](scripts/11-scenes.md)|正文初稿|
-|十二|[迟到的水壶](scripts/12-scenes.md)|分场细纲|
-|十三|靠窗还是靠门|大纲|
+|十二|[迟到的水壶](scripts/12.md) · [事件与对白](scripts/12-notes.md) · [细纲](scripts/12-scenes.md)|正文初稿|
+|十三|[靠窗还是靠门](scripts/13-scenes.md)|分场细纲|
 
 [篇章大纲](outline.md)记录人物与时间线。[迭代记录](LOG.md)和[待办](PLAN.md)用于接续工作。按[章节需求](art-needs.md)查找[续篇美术](../art/sequel/README.md)，每批独立保存位图与实际提示词。新章正文和分场均放在 scripts/，制作说明不进入台词。
