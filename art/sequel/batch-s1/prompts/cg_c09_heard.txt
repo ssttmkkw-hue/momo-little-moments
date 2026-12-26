@@ -1,0 +1,17 @@
+Original premium anime visual-novel illustration for a quiet contemporary slice-of-life story about two adults in ordinary working life. Refined thin softly colored linework, soft painterly cel shading with gentle gradients, low-to-medium saturation palette of peach, misty apricot, ivory, warm wood, winter blue and tea brown, natural light decided by the scene, believable everyday objects and materials. Restrained, calm, lived-in mood. No sparkles, no floating hearts, no glow filter, no lens flare. No text, letters, numbers, logos, watermark, signature, border or UI.
+
+Taoyin, a clearly adult young woman in her early twenties, petite, with ordinary natural adult proportions about seven heads tall, small modest bust, no emphasis on chest or thighs, not a child. Short airy apricot-gold bob ending just above the jaw with peach-pink inner streaks and slightly tousled bangs (keep the hair SHORT), one small curved heart-shaped ahoge, rose-pink eyes, a small gold heart hair clip with a thin crimson ribbon bow on the same side of the head as in the reference (do not mirror), a thin red thread tied around her left wrist, a tiny fang visible only when she laughs. Ordinary human form: no wings, no halo, no magic effects.
+
+Key-event illustration in native vertical portrait 9:16, one coherent authored shot, full bleed. Keep the important faces, hands and objects within y=10-66% and within the central 80% of the width; the bottom 32% sits behind a dialogue box and may only hold table surface, floor or other continuation. Preserve the exact identity of every supplied character reference and the layout of every supplied location reference. Natural adult anatomy, anatomically correct hands with five fingers, modest everyday clothing, no erotic framing. Any phone shown has a blank dark screen facing the camera.
+
+Native 9:16 portrait. Candid medium close shot at the stall in reference 4 at golden hour. Ref 1 is exact summer outfit and face, 2 and 3 identity, 5 painting style only. At left in foreground the plain cream ceramic wind bell of ref 4 with its blank sky blue paper tail fluttering sideways, in sharp focus. At right near it, Taoyin turns her eyes toward the unseen narrator with an expectant delighted half smile, lips slightly parted as though asking did you hear it too? Single gold heart clip with red bow on viewer left. Warm rim light in her short hair. Bay, hills and railing softly out of focus behind. Frame just her head and upper torso, arms down, hands entirely out of shot. Her eyes at y=36%, bell at y=32%, tail ends above 60%. No other person. Intimate observational everyday moment. Critical correction: move the whole bell inward. Bell center at 28 percent of canvas width, NOT near edge. Leave the leftmost 16 percent of canvas completely empty of bells. Show just ONE bell total, no other bells in background. Place face at x=62 percent. Slightly wider shot.
+
+参考图（输入顺序）
+art/sprites/momo_adult_summer_smile.png
+art/ref/momo_adult_f1.png
+art/sprites/momo_adult_work_neutral.png
+art/sequel/batch-s1/bg/bg_s1_quay_evening.png
+art/bg/bg_street_summer.png
+工具：内置 ImageGen
+日期：2026-12-26
+重试：1

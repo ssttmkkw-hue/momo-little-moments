@@ -1,0 +1,14 @@
+Original premium anime visual-novel illustration for a quiet contemporary slice-of-life story about two adults in ordinary working life. Refined thin softly colored linework, soft painterly cel shading with gentle gradients, low-to-medium saturation palette of peach, misty apricot, ivory, warm wood, winter blue and tea brown, natural light decided by the scene, believable everyday objects and materials. Restrained, calm, lived-in mood. No sparkles, no floating hearts, no glow filter, no lens flare. No text, letters, numbers, logos, watermark, signature, border or UI.
+
+Lighting and season edit of the reference background. Keep the camera, perspective, architecture, furniture and every object in exactly the same position and shape. Change only the time of day, weather, season and lighting as described below. No people.
+
+Edit only image 1, other references style only. Same native vertical 9:16. Early summer golden hour before sunset with pale apricot clouds, long lavender shadows, oblique amber glints on the water, sunlight from off frame right. Keep every contour registered including ferry, blue slips, pots and bench. No people or lettering.
+
+参考图（输入顺序）
+art/sequel/batch-s1/bg/bg_s1_quay.png
+art/bg/bg_street_summer.png
+art/bg/bg_park_may.png
+art/ref/style_tang_keke.png
+工具：内置 ImageGen
+日期：2026-12-26
+重试：0
