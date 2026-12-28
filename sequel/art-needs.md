@@ -40,4 +40,6 @@
 
 二十五《小杯》S17 三图 done 待验收。bg_s17_open、bg_s17_seat、cg_c25_cups。复查 S9 午景两张蓝边竹席符合找画动作，复用 bg_s9_mats、bg_s2_desk 和工作装 listening、neutral、unsure、smile。陈先生此前仅有绿工服口述，本章与林棠并排朝窗，保留画外声。无新立绘或 Q 版。
 
-二十六《耳朵里的水》S18 计划泳馆入口夜景、脚边积水与鞋印、面对面写生近景、站牌拆卸后的街口。桃音沿用夏装，不拍更衣室。
+二十六《耳朵里的水》S18 两背景两 CG。bg_s18_pool、cg_c26_prints、cg_c26_tilt 为 done，bg_s18_curb 为 needs_review，均待验收。复用 bg_s14_window、成年夏装 smile、thinking、gentle。前台与工人画外，男主第一视角，无 Q 版。
+
+二十七《靠窗那一排》S19 计划新站晨景、车内靠窗座、原站午景与包装纸路线图。复用泳馆空间，水下段先用声音。核对街口长凳、斑马线与行车方向。
