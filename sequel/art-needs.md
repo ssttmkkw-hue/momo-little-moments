@@ -2,7 +2,7 @@
 
 ## 第一篇 · 窗边的位置
 
-第九章由[批次 1](../art/sequel/README.md)交付。整张立绘直接切换，不拆件。第十八章起为预估，随正文逐项核销。全篇目前均为成年实体，不需手机 Q 版。男主为第一人称，无单独立绘。
+第九章由[批次 1](../art/sequel/README.md)交付。整张立绘直接切换，不拆件。第十九章起为预估，随正文逐项核销。全篇目前均为成年实体，不需手机 Q 版。男主为第一人称，无单独立绘。
 
 |章|服装与表情|背景与差分|关键 CG|进度|
 |---|---|---|---|---|
@@ -24,4 +24,6 @@
 
 十七《走到凉席店》S9 四图 done，待验收。新增 bg_s9_mats、bg_s9_turn、bg_s9_bus、cg_c17_laces。试望桥灯用主观空镜。复用工作装 neutral、smile、listening、unsure 与 bg_s3_upstairs、bg_s2_desk、bg_s2_desk_dusk。电话仅声音，洗车人由水声和旁白带出。
 
-十八《一人坐一头》S10 预估沿途长凳暮色、分饭 CG、文化馆门厅日景。周六夏装，周二工作装。若正面出场，林棠与陈先生各需日常及交谈差分。
+十八《一人坐一头》S10 三图 done，待验收。新增 bg_s10_bench、cg_c18_lid、bg_s10_hall。复用 bg_s2_desk_dusk、bg_s3_upstairs、bg_s2_desk、bg_s8_counter、bg_s8_detour。夏装 smile、sheepish、relaxed，工作装 neutral、listening、unsure、time、smile。会员及取件人均在画外，回程黑场用滚筒声，无新立绘或手机形态。
+
+十九《厨房里的第二把椅子》S11 预估菜摊傍晚、男主厨房夏夜与双椅速写 CG。核对 bg_c05_kitchen 和已有围裙套组后决定差分。

@@ -127,3 +127,13 @@
 |[bg_s9_turn](batch-s9/bg/bg_s9_turn.png)|done|左站桩右水管，桥灯与天线在屋顶上方，无水面|
 |[bg_s9_bus](batch-s9/bg/bg_s9_bus.png)|done|双人蓝座、上方双风口，窗外树影横移|
 |[cg_c17_laces](batch-s9/cg/cg_c17_laces.png)|done|首稿鞋尖落入字幕区，重画一次改俯拍，鞋眼空、鞋带分置，底部留出木地板|
+
+## S10 · [一人坐一头](../../sequel/scripts/18.md)
+
+[提示词与输入记录](batch-s10/prompts/)。内置 ImageGen，均为 941×1672 RGB 不透明 PNG。逐张目检无人物、可读字、水印、界面或边框。待验收，未实机。
+
+|图|状态|目检|
+|---|---|---|
+|[bg_s10_bench](batch-s10/bg/bg_s10_bench.png)|done|长凳两头原木色，中段绿漆。对街滚筒可辨，右下漆桶可能被字幕遮住，另有对白提示。|
+|[cg_c18_lid](batch-s10/cg/cg_c18_lid.png)|done|前两稿高 1671，重试两次。右端木纹、左缘绿漆、米饭青椒炒蛋与横筷在字幕上方。|
+|[bg_s10_hall](batch-s10/bg/bg_s10_hall.png)|done|从 S8 窗口朝门看，两凳一阴一晒，沿用木台、托盘与绣球花。|
