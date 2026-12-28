@@ -42,6 +42,8 @@
 
 二十七 · [靠窗那一排](scripts/27.md) · [事件与对白](scripts/27-notes.md) · [细纲](scripts/27-scenes.md)（正文初稿）
 
-二十八 · [空出来的半小时](scripts/28-scenes.md)（分场细纲）
+二十八 · [空出来的半小时](scripts/28.md) · [事件与对白](scripts/28-notes.md) · [细纲](scripts/28-scenes.md)（正文初稿）
+
+二十九 · [只挂在店里](scripts/29-scenes.md)（分场细纲）
 
 [篇章大纲](outline.md)记录人物与时间线。[迭代记录](LOG.md)和[待办](PLAN.md)用于接续工作。按[章节需求](art-needs.md)查找[续篇美术](../art/sequel/README.md)，每批独立保存位图与实际提示词。新章正文和分场均放在 scripts/，制作说明不进入台词。
