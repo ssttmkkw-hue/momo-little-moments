@@ -18,4 +18,6 @@
 
 十四《伞底下》S6 新图 5/5 done，待验收。成年夏装 smile、relaxed、sheepish 复用，新增 study。bg_s6_shop、bg_s6_shop_rain、bg_s6_stop 与 cg_c14_shoes。师傅和同桌仅画外音。两处黑场由车门和檐水声衔接，照片不出画。
 
-十五《午休到几点》预估 S7。工作装复用，补看表差分。文化馆外站牌晴日、空教室午后、搬椅后同机位差分，CG 拍两把椅子间搁着的未拆午饭。两位会员电话出场。待正文核销。
+十五《午休到几点》S7 五图 done，待验收。工作装 neutral、listening、smile、unsure 复用，加 time 看手机计时。复用 bg_s3_upstairs、bg_s2_desk、bg_s2_desk_dusk。新图 bg_s7_stop、bg_s7_room、bg_s7_ready、cg_c15_lunch。无手机形态，会员、值班员与店员仅声音。
+
+十六《过了十二点》S8 拟补文化馆借用窗口、无人教室午后差分、钥匙与收据近景、站牌背面改道告示（不画字）。工作装复用，待正文定表情。

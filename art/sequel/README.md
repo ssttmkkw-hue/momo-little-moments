@@ -91,3 +91,17 @@
 |[cg_c14_shoes](batch-s6/cg/cg_c14_shoes.png)|941×1672 RGB PNG|done|深蓝伞下实鞋一双，三组铅笔站姿，鞋底约在画高 60% 以内|
 
 夏装 smile 作编辑底图，唐可可仅参考线质。外景参考本篇婚介所日景质感。CG 输入男主半身参考及 S4 习作，棕色系带鞋为本章新设。逐张目检未见文字、水印、界面、黑边或额外人物。needs_review 无。未实机验证或像素叠图。
+
+## S7 · [午休到几点](../../sequel/scripts/15.md)
+
+[内置 ImageGen 实际提示词与输入记录](batch-s7/prompts/)。上轮自动保存的两张教室图原样保留。本轮续做三张，均首稿。
+
+|源图|规格 PNG|状态|目检|
+|---|---|---|---|
+|[bg_s7_room](batch-s7/bg/bg_s7_room.png)|941×1672 RGB|done|窗和把杆在左，叠椅在右|
+|[bg_s7_ready](batch-s7/bg/bg_s7_ready.png)|941×1672 RGB|done|同机位，桌旁两把蓝椅|
+|[cg_c15_lunch](batch-s7/cg/cg_c15_lunch.png)|941×1672 RGB|done|纸袋封口、手机背面及两侧椅子可辨|
+|[bg_s7_stop](batch-s7/bg/bg_s7_stop.png)|941×1672 RGB|done|承接 S6 左楼右站，路面干燥|
+|[momo_adult_work_time](batch-s7/sprites/momo_adult_work_time.png)|1024×1536 RGBA|done|工作装 neutral 编辑，唐可可仅供线质。视线右下，发饰、腕绳同侧，双手保留|
+
+逐图未见多余人物、文字、水印、界面或黑边。复看 S4 画室与包、S5 窗边画稿、S6 鞋稿，包的夹子和提带延续，画室为木凳，无排练把杆。未发现新增 needs_review 项。待验收，未实机或逐像素对齐。
