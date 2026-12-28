@@ -116,3 +116,14 @@
 |[cg_c16_receipt](batch-s8/cg/cg_c16_receipt.png)|941×1672 RGB|done|同窗台，蓝牌钥匙与白粉两联在字幕区上方|
 |[bg_s8_empty](batch-s8/bg/bg_s8_empty.png)|941×1672 RGB|done|对照 S7 room，左窗把杆、空桌和右侧椅摞位置一致，阴天独立空镜，未逐像素验证|
 |[bg_s8_detour](batch-s8/bg/bg_s8_detour.png)|941×1672 RGB|done|S7 stop 反向近景，左路右馆，箭头无字，单独出画|
+
+## S9 · [走到凉席店](../../sequel/scripts/17.md)
+
+[提示词、输入及重试记录](batch-s9/prompts/)。下列均为 941×1672 RGB 不透明 PNG，逐张打开检查，无人物、可读文字、水印或边框。待验收，未实机。
+
+|图|状态|目检|
+|---|---|---|
+|[bg_s9_mats](batch-s9/bg/bg_s9_mats.png)|done|右侧两张蓝边竹席，左巷转弯，坡度较缓|
+|[bg_s9_turn](batch-s9/bg/bg_s9_turn.png)|done|左站桩右水管，桥灯与天线在屋顶上方，无水面|
+|[bg_s9_bus](batch-s9/bg/bg_s9_bus.png)|done|双人蓝座、上方双风口，窗外树影横移|
+|[cg_c17_laces](batch-s9/cg/cg_c17_laces.png)|done|首稿鞋尖落入字幕区，重画一次改俯拍，鞋眼空、鞋带分置，底部留出木地板|
