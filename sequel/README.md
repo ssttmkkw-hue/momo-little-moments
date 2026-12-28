@@ -18,6 +18,8 @@
 
 十五 · [午休到几点](scripts/15.md) · [事件与对白](scripts/15-notes.md) · [细纲](scripts/15-scenes.md)（正文初稿）
 
-十六 · [过了十二点](scripts/16-scenes.md)（分场细纲）
+十六 · [过了十二点](scripts/16.md) · [事件与对白](scripts/16-notes.md) · [细纲](scripts/16-scenes.md)（正文初稿）
+
+十七 · [走到凉席店](scripts/17-scenes.md)（分场细纲）
 
 [篇章大纲](outline.md)记录人物与时间线。[迭代记录](LOG.md)和[待办](PLAN.md)用于接续工作。按[章节需求](art-needs.md)查找[续篇美术](../art/sequel/README.md)，每批独立保存位图与实际提示词。新章正文和分场均放在 scripts/，制作说明不进入台词。

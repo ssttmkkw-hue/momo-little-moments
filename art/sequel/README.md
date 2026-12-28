@@ -105,3 +105,14 @@
 |[momo_adult_work_time](batch-s7/sprites/momo_adult_work_time.png)|1024×1536 RGBA|done|工作装 neutral 编辑，唐可可仅供线质。视线右下，发饰、腕绳同侧，双手保留|
 
 逐图未见多余人物、文字、水印、界面或黑边。复看 S4 画室与包、S5 窗边画稿、S6 鞋稿，包的夹子和提带延续，画室为木凳，无排练把杆。未发现新增 needs_review 项。待验收，未实机或逐像素对齐。
+
+## S8 · [过了十二点](../../sequel/scripts/16.md)
+
+[实际提示词与输入](batch-s8/prompts/)。工作装沿用本篇与 S7。四张均为不透明原生 PNG，首稿逐张打开复看，无人物、可读文字、水印、黑边。待验收，未实机。
+
+|图|尺寸|状态|目检|
+|---|---|---|---|
+|[bg_s8_counter](batch-s8/bg/bg_s8_counter.png)|941×1672 RGB|done|左楼梯右托盘，定稿日景参考色调，art/ref 仅参考线质|
+|[cg_c16_receipt](batch-s8/cg/cg_c16_receipt.png)|941×1672 RGB|done|同窗台，蓝牌钥匙与白粉两联在字幕区上方|
+|[bg_s8_empty](batch-s8/bg/bg_s8_empty.png)|941×1672 RGB|done|对照 S7 room，左窗把杆、空桌和右侧椅摞位置一致，阴天独立空镜，未逐像素验证|
+|[bg_s8_detour](batch-s8/bg/bg_s8_detour.png)|941×1672 RGB|done|S7 stop 反向近景，左路右馆，箭头无字，单独出画|
