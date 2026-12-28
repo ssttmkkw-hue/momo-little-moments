@@ -34,4 +34,6 @@
 
 二十二《别替我扶着》S14 三图 done 待验收。窗边夜景 bg_s14_window、脱页 cg_c22_map、背影 cg_c22_back。复用 bg_s2_desk_dusk、bg_s2_desk、夏装 smile、study、sheepish。次晨桃音主观镜头，电话画外，无新立绘或 Q 版。
 
-二十三《印浅一点》S15 计划复印店双门午景、复印台、背影复印件差分、父亲修收音机的旧照。照片仅背影与托碟小手，无地址。
+二十三《印浅一点》S15 四图 done 待验收。bg_s15_shop、bg_s15_counter、cg_c23_copy、cg_c23_radio。复用 bg_s2_desk 与工作装 neutral、unsure、smile、listening。浅印件用对白表现。店员、会员、母亲画外，旧照仅父亲背影与孩子的手，无新立绘或 Q 版。
+
+二十四《再走一遍》S16 计划晚课桌面、桥下黄昏、桥面俯视与挥本倒影 CG。复用工作装、夏装及速写班场景。老师画外，浅印件不公开。

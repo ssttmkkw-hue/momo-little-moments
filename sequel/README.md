@@ -32,6 +32,8 @@
 
 二十二 · [别替我扶着](scripts/22.md) · [事件与对白](scripts/22-notes.md) · [细纲](scripts/22-scenes.md)（正文初稿）
 
-二十三 · [印浅一点](scripts/23-scenes.md)（分场细纲）
+二十三 · [印浅一点](scripts/23.md) · [事件与对白](scripts/23-notes.md) · [细纲](scripts/23-scenes.md)（正文初稿）
+
+二十四 · [再走一遍](scripts/24-scenes.md)（分场细纲）
 
 [篇章大纲](outline.md)记录人物与时间线。[迭代记录](LOG.md)和[待办](PLAN.md)用于接续工作。按[章节需求](art-needs.md)查找[续篇美术](../art/sequel/README.md)，每批独立保存位图与实际提示词。新章正文和分场均放在 scripts/，制作说明不进入台词。
