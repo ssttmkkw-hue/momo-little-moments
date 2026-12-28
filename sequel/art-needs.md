@@ -26,4 +26,6 @@
 
 十八《一人坐一头》S10 三图 done，待验收。新增 bg_s10_bench、cg_c18_lid、bg_s10_hall。复用 bg_s2_desk_dusk、bg_s3_upstairs、bg_s2_desk、bg_s8_counter、bg_s8_detour。夏装 smile、sheepish、relaxed，工作装 neutral、listening、unsure、time、smile。会员及取件人均在画外，回程黑场用滚筒声，无新立绘或手机形态。
 
-十九《厨房里的第二把椅子》S11 预估菜摊傍晚、男主厨房夏夜与双椅速写 CG。核对 bg_c05_kitchen 和已有围裙套组后决定差分。
+十九《厨房里的第二把椅子》S11 三图 done，待验收。bg_s11_market、bg_s11_kitchen、cg_c19_chairs。复用 bg_s2_desk，工作装 listening、unsure，夏装 smile、relaxed，围裙 focused、smile。电话只听桃音一端，阳台人物在画外，无新增服装或手机形态。
+
+二十《从哪头亮起》S12 计划坡底蓝调与桥灯差分、双份凉面 CG、凉席店入夜差分。核对 S9 遮挡及夏装表情。

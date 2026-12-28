@@ -137,3 +137,13 @@
 |[bg_s10_bench](batch-s10/bg/bg_s10_bench.png)|done|长凳两头原木色，中段绿漆。对街滚筒可辨，右下漆桶可能被字幕遮住，另有对白提示。|
 |[cg_c18_lid](batch-s10/cg/cg_c18_lid.png)|done|前两稿高 1671，重试两次。右端木纹、左缘绿漆、米饭青椒炒蛋与横筷在字幕上方。|
 |[bg_s10_hall](batch-s10/bg/bg_s10_hall.png)|done|从 S8 窗口朝门看，两凳一阴一晒，沿用木台、托盘与绣球花。|
+
+## S11 · [厨房里的第二把椅子](../../sequel/scripts/19.md)
+
+[提示词与输入](batch-s11/prompts/)。原生 941×1672 不透明 PNG，逐张目检，无可读文字、水印、边框或多余人物，待验收及实机核对。
+
+|图|状态|自检|
+|---|---|---|
+|[bg_s11_market](batch-s11/bg/bg_s11_market.png)|done|初稿墙顶虚化，重画一次。落水管连续，青椒和冰柜盖在字幕上方。|
+|[bg_s11_kitchen](batch-s11/bg/bg_s11_kitchen.png)|done|第五章厨房夏暮差分，左水槽右冰箱，窗外绿叶。搬椅前空镜。|
+|[cg_c19_chairs](batch-s11/cg/cg_c19_chairs.png)|done|两把木椅各四腿，左座摊书，纸面两团影子尚未修改。|
