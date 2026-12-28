@@ -38,4 +38,6 @@
 
 二十四《再走一遍》S16 四图 done 待验收。bg_s16_desk、bg_s16_arch、bg_s16_down、cg_c24_wave。复用 bg_s2_desk、bg_s4_class 和夏装 relaxed、smile、study、sheepish、listen。电话与老师画外，浅印件不入镜，无新增立绘或 Q 版。
 
-二十五《小杯》S17 计划饮料店开门与内座、双杯摆车 CG、凉席店午景。核查陈先生既有外观与立绘缺口，林棠主观镜头。
+二十五《小杯》S17 三图 done 待验收。bg_s17_open、bg_s17_seat、cg_c25_cups。复查 S9 午景两张蓝边竹席符合找画动作，复用 bg_s9_mats、bg_s2_desk 和工作装 listening、neutral、unsure、smile。陈先生此前仅有绿工服口述，本章与林棠并排朝窗，保留画外声。无新立绘或 Q 版。
+
+二十六《耳朵里的水》S18 计划泳馆入口夜景、脚边积水与鞋印、面对面写生近景、站牌拆卸后的街口。桃音沿用夏装，不拍更衣室。
