@@ -159,3 +159,15 @@
 |[bg_s12_lit](batch-s12/bg/bg_s12_lit.png)|done|三盏全亮，站桩、天线和水管与 S9 对位。|
 |[bg_s12_mats](batch-s12/bg/bg_s12_mats.png)|done|两张席子和巷口保留，壁灯照亮店面。|
 |[cg_c20_noodles](batch-s12/cg/cg_c20_noodles.png)|done|初稿露出全亮桥灯，重画一次改俯拍。两份面与汁罐清楚，左盒上缘靠近菜单区。|
+
+## S13 · [水里那半个](../../sequel/scripts/21.md)
+
+[实际提示词与输入](batch-s13/prompts/)。ImageGen 原生不透明 PNG，均为 941×1672。逐张目检无文字、水印、边框或额外人物。待验收与实机裁切检查。
+
+|图|状态|自检|
+|---|---|---|
+|[桥头](batch-s13/bg/bg_s13_steps.png)|done|中央扶手下接河岸，先给无字幕空镜。|
+|[河岸](batch-s13/bg/bg_s13_bank.png)|done|沿用阶下矮灯及对岸屋窗，石凳在镜外。|
+|[夜站](batch-s13/bg/bg_s13_night.png)|done|S12 全亮版入夜，检修灯仍亮。|
+|[终场](batch-s13/bg/bg_s13_final.png)|done|一朵金菊在桥上方，站桩与桥灯位置延续。|
+|[碎倒影](batch-s13/cg/cg_c21_wake.png)|done|初稿船浪偏低，重画一次，浪线穿过画面中部。|

@@ -30,4 +30,6 @@
 
 二十《从哪头亮起》S12 五图 done，待验收。bg_s12_blue、bg_s12_ends、bg_s12_lit、bg_s12_mats、cg_c20_noodles。复用 bg_s2_desk、bg_s2_desk_dusk，工作装 listening、unsure、smile，夏装 smile、study、sheepish、relaxed。林棠仅电话，无新立绘或 Q 版。
 
-二十一《水里那半个》S13 计划桥头夜阶、河岸与碎倒影 CG、坡底夜色及终场烟花差分。核对 S1 夏装 listen 和 S6 study，背影速写不含可识别五官。
+二十一《水里那半个》S13 四背景一 CG，done 待验收。复用 S12 凉席店、夏装 listen、study、relaxed、smile、sheepish。画外群声，无新角色立绘或手机形态。
+
+二十二《别替我扶着》S14 计划窗边双椅夜景、旧书脱页与折叠地图特写、男主背影写生 CG。复用夏装，核对 hero_ref 与旧街地标，地图无地址。
