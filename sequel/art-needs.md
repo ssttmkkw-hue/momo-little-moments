@@ -36,4 +36,6 @@
 
 二十三《印浅一点》S15 四图 done 待验收。bg_s15_shop、bg_s15_counter、cg_c23_copy、cg_c23_radio。复用 bg_s2_desk 与工作装 neutral、unsure、smile、listening。浅印件用对白表现。店员、会员、母亲画外，旧照仅父亲背影与孩子的手，无新立绘或 Q 版。
 
-二十四《再走一遍》S16 计划晚课桌面、桥下黄昏、桥面俯视与挥本倒影 CG。复用工作装、夏装及速写班场景。老师画外，浅印件不公开。
+二十四《再走一遍》S16 四图 done 待验收。bg_s16_desk、bg_s16_arch、bg_s16_down、cg_c24_wave。复用 bg_s2_desk、bg_s4_class 和夏装 relaxed、smile、study、sheepish、listen。电话与老师画外，浅印件不入镜，无新增立绘或 Q 版。
+
+二十五《小杯》S17 计划饮料店开门与内座、双杯摆车 CG、凉席店午景。核查陈先生既有外观与立绘缺口，林棠主观镜头。

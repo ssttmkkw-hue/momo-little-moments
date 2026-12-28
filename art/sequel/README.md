@@ -192,3 +192,14 @@
 |[复印台](batch-s15/bg/bg_s15_counter.png)|done|右门内机位，货架、垂叶与柜台方位一致。|
 |[深印件](batch-s15/cg/cg_c23_copy.png)|done|对照 S14 背影和 hero_ref，左肩外三道浅线可辨。|
 |[修收音机](batch-s15/cg/cg_c23_radio.png)|done|父亲背对镜头，右侧小手搭碟沿，螺丝可见。旧照纸边属于场内物件。|
+
+## S16 · 第二十四章《再走一遍》
+
+[实际提示词及输入](batch-s16/prompts/)逐图记录。内置 ImageGen，四图均为 941 × 1672 PNG，首稿。逐张目检无文字、界面、水印或黑边。复查 S4 晚课与 S13 河岸，窗向、画架与沿河栏杆相符。新机位不作像素叠合。待验收，未实机验证。
+
+|图|状态|自检|
+|---|---|---|
+|[晚课桌面](batch-s16/bg/bg_s16_desk.png)|done|左窗右画架，蓝本合起，桌上空纸不作浅印件。|
+|[桥下](batch-s16/bg/bg_s16_arch.png)|done|左桥墩右河面，中央可放夏装立绘。|
+|[桥面俯视](batch-s16/bg/bg_s16_down.png)|done|左上步道，近栏位于字幕区。|
+|[挥本倒影](batch-s16/cg/cg_c24_wave.png)|done|以夏装 smile 和 momo_adult_f1 核对发色与红带。白页和倒置头部在上三分之二，手随水纹碎开。|
