@@ -203,3 +203,13 @@
 |[桥下](batch-s16/bg/bg_s16_arch.png)|done|左桥墩右河面，中央可放夏装立绘。|
 |[桥面俯视](batch-s16/bg/bg_s16_down.png)|done|左上步道，近栏位于字幕区。|
 |[挥本倒影](batch-s16/cg/cg_c24_wave.png)|done|以夏装 smile 和 momo_adult_f1 核对发色与红带。白页和倒置头部在上三分之二，手随水纹碎开。|
+
+## S17 · [小杯](../../sequel/scripts/25.md)
+
+[输入与逐图提示词](batch-s17/prompts/)。三张原生 RGB PNG 均为 941×1672，已逐张目检，无可读字、水印、边框或人物误入。待验收，未实机。凉席店沿用 S9，桃音沿用工作装。
+
+|画面|状态|自检|
+|---|---|---|
+|[开店](batch-s17/bg/bg_s17_open.png)|done|左窗高凳，普通椅倒扣，蓝布高于字幕。|
+|[里座](batch-s17/bg/bg_s17_seat.png)|done|首张宽 940，重生成一次。窗外蓝车，右侧绿砖柜台，椅已放下。|
+|[两辆车](batch-s17/cg/cg_c25_cups.png)|done|左红茶右奶茶，水迹相背。右杯底靠近字幕上沿，先无字停一拍。|
