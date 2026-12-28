@@ -2,7 +2,7 @@
 
 ## 第一篇 · 窗边的位置
 
-第九章由[批次 1](../art/sequel/README.md)交付。整张立绘直接切换，不拆件。第十九章起为预估，随正文逐项核销。全篇目前均为成年实体，不需手机 Q 版。男主为第一人称，无单独立绘。
+第九章由[批次 1](../art/sequel/README.md)交付。整张立绘直接切换，不拆件。第二十一章起为预估，随正文逐项核销。全篇目前均为成年实体，不需手机 Q 版。男主为第一人称，无单独立绘。
 
 |章|服装与表情|背景与差分|关键 CG|进度|
 |---|---|---|---|---|
@@ -28,4 +28,6 @@
 
 十九《厨房里的第二把椅子》S11 三图 done，待验收。bg_s11_market、bg_s11_kitchen、cg_c19_chairs。复用 bg_s2_desk，工作装 listening、unsure，夏装 smile、relaxed，围裙 focused、smile。电话只听桃音一端，阳台人物在画外，无新增服装或手机形态。
 
-二十《从哪头亮起》S12 计划坡底蓝调与桥灯差分、双份凉面 CG、凉席店入夜差分。核对 S9 遮挡及夏装表情。
+二十《从哪头亮起》S12 五图 done，待验收。bg_s12_blue、bg_s12_ends、bg_s12_lit、bg_s12_mats、cg_c20_noodles。复用 bg_s2_desk、bg_s2_desk_dusk，工作装 listening、unsure、smile，夏装 smile、study、sheepish、relaxed。林棠仅电话，无新立绘或 Q 版。
+
+二十一《水里那半个》S13 计划桥头夜阶、河岸与碎倒影 CG、坡底夜色及终场烟花差分。核对 S1 夏装 listen 和 S6 study，背影速写不含可识别五官。

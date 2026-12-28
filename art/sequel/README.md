@@ -147,3 +147,15 @@
 |[bg_s11_market](batch-s11/bg/bg_s11_market.png)|done|初稿墙顶虚化，重画一次。落水管连续，青椒和冰柜盖在字幕上方。|
 |[bg_s11_kitchen](batch-s11/bg/bg_s11_kitchen.png)|done|第五章厨房夏暮差分，左水槽右冰箱，窗外绿叶。搬椅前空镜。|
 |[cg_c19_chairs](batch-s11/cg/cg_c19_chairs.png)|done|两把木椅各四腿，左座摊书，纸面两团影子尚未修改。|
+
+## S12 · 从哪头亮起
+
+[第二十章](../../sequel/scripts/20.md) · [逐图提示词与输入](batch-s12/prompts/)。内置 ImageGen，五张均为 941×1672 RGB PNG。沿用 S9 机位，唐可可仅参考线质。逐图目检无文字、界面、水印、黑边或人物。待验收，未实机验证。
+
+|图|状态|自检|
+|---|---|---|
+|[bg_s12_blue](batch-s12/bg/bg_s12_blue.png)|done|误报前空镜。检修灯尚不明显，误报时切立绘近景。|
+|[bg_s12_ends](batch-s12/bg/bg_s12_ends.png)|done|从全亮版编辑，中灯暗，两端及梁下灯亮，屋顶遮水。|
+|[bg_s12_lit](batch-s12/bg/bg_s12_lit.png)|done|三盏全亮，站桩、天线和水管与 S9 对位。|
+|[bg_s12_mats](batch-s12/bg/bg_s12_mats.png)|done|两张席子和巷口保留，壁灯照亮店面。|
+|[cg_c20_noodles](batch-s12/cg/cg_c20_noodles.png)|done|初稿露出全亮桥灯，重画一次改俯拍。两份面与汁罐清楚，左盒上缘靠近菜单区。|
