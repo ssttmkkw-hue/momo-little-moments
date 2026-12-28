@@ -42,4 +42,6 @@
 
 二十六《耳朵里的水》S18 两背景两 CG。bg_s18_pool、cg_c26_prints、cg_c26_tilt 为 done，bg_s18_curb 为 needs_review，均待验收。复用 bg_s14_window、成年夏装 smile、thinking、gentle。前台与工人画外，男主第一视角，无 Q 版。
 
-二十七《靠窗那一排》S19 计划新站晨景、车内靠窗座、原站午景与包装纸路线图。复用泳馆空间，水下段先用声音。核对街口长凳、斑马线与行车方向。
+二十七《靠窗那一排》S19。bg_s19_bus、bg_s19_bench、cg_c27_map 为 done，bg_s19_stop 为 needs_review。复用 bg_s18_pool。桃音成年第一视角，后段只发消息，乘客等画外，无需新立绘或 Q 版。包装纸仅展示初稿。
+
+二十八《空出来的半小时》S20 计划早点铺收摊、旧书店转角、书架挂钩特写。沿用夏装与泳馆，核对旧速写再决定近景。
